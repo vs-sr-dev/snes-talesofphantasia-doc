@@ -36,19 +36,31 @@ consecutive pairs are exactly adjacent). Only four call sites in the whole
 image reference a bank in the `$40`-`$5F` range with a literal operand, so
 almost all of that arena is reached some other way.
 
+**Progress since the first pass.** Three-byte directories *are* used for the
+extension: `$C2:8D57` (8 slots) and `$C6:6BEF` (12 slots) both index blocks in
+banks `$45`, `$49` and `$4A`, and every entry in them unpacks to exactly 2,048
+bytes ([05](05-snes-resources.md)). So the mechanism exists — there is simply
+not enough of it. The four known directories cover 147 blocks in total, of
+which 20 are in the extension. That leaves **797 extension blocks
+unaccounted for.**
+
 Ruled out:
 
-* A contiguous directory of three-byte long addresses. `tools/dir_scan.py`
-  finds only the 100-entry sound table at `$E8:0000` plus two runs too short to
-  trust.
-* The same with four-byte entries — zero hits anywhere in the image.
+* Four-byte long addresses — `tools/dir_scan.py --stride 4` finds nothing
+  anywhere in the image, so long addresses are only ever stored three wide.
+* A single large directory of any kind. If one existed it would have to be
+  either dense (and the stride-3 scan would see it) or sparse with `$00:0000`
+  holes (which the scan now handles).
 
 **Attack:** the five `JSL $C7F4CF` call sites that do *not* use literal
 operands ([`reports/snes-resource-calls.txt`](../reports/snes-resource-calls.txt))
 compute their source at run time. Disassembling backwards from those five
-should reveal the indexing scheme directly. Parallel arrays — a 16-bit offset
-table and a separate 8-bit bank table — are the obvious candidate, and would
-be invisible to a scan that assumes interleaved entries.
+should reveal the scheme directly. Parallel arrays — a 16-bit offset table and
+a separate 8-bit bank table — remain the obvious candidate, and would be
+invisible to any scan that assumes interleaved entries. A second possibility
+worth testing cheaply: since the arena is a chain, an index may store only a
+*start* address and a count, with the loader walking `offset + 9 + packed` from
+block to block.
 
 ## Streamed audio
 
@@ -77,14 +89,6 @@ harmless, but a systematic `+1` in 28% of blocks and never `+2` is too regular
 to be noise in the source data. Most likely an off-by-one in the original
 packing tool's bookkeeping. Confirming that would need a matching *compressor*
 that reproduces the shipped streams byte for byte.
-
-## The two short directories
-
-`$C2:8D57` (8 entries) and `$C6:6BEF` (12 entries, banks `$49`-`$4A`) pass the
-strict all-entries-decode test but are short enough that coincidence cannot be
-ruled out. `$C6:6BEF` is bracketed by `PLP / RTS` before and code after, which
-is what a genuine local table looks like. Reading the code around both would
-settle it in a few minutes.
 
 ## GBA: the unclassified directories
 

@@ -143,10 +143,16 @@ length code it costs.
 
 Any type byte that is neither `$81` nor `$83` falls through to `$C7:F592`,
 which reads the count from `+5` and copies that many bytes from `+9` verbatim.
-It is used, though rarely: entry 99 of the sound directory at `$E8:0000`
-([05](05-snes-resources.md)) points at a block of type **`$80`** at `$EC:BF6B`
-whose two size fields are both 189 — a payload the packer could not shrink, so
-it stored it and set a type byte outside the two compressed codes.
+It is used, though rarely. Of the 147 blocks reachable from the cartridge's
+four directories ([05](05-snes-resources.md)) the type mix is 120 `$83`,
+24 `$81` and **three `$80`**: `$49:5A00` and `$49:6209`, both 2,048 bytes in
+and 2,048 out, and `$EC:BF6B` at 189 bytes each way. All three are payloads the
+packer could not shrink, so it stored them verbatim and set a type byte outside
+the two compressed codes.
+
+Note that the whole-image scan in `top_lzss.py --scan` only looks for `$81` and
+`$83`, so the 1089-block census below does not include stored blocks; they are
+found only by following a directory.
 
 ## Verification
 

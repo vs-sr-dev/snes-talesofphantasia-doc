@@ -23,18 +23,19 @@ the first.
 | Size / mapping | 6 MiB, **ExHiROM + FastROM** (`$35`) — one of only two commercial ExHiROM games | 8 MiB, flat |
 | Enhancement chip | **none** — plain mask ROM, 5A22 + SPC700 only | n/a |
 | Codec | in-house LZSS, types `$81` / `$83`, 457-byte decoder at `$C7:F4CF` | GBA BIOS `LZ77UnComp` / `RLUnComp` |
-| Asset addressing | literal `bank:offset` immediates at 99 call sites; **one** directory in the whole cartridge | 133 pointer arrays |
+| Asset addressing | literal `bank:offset` immediates at 99 call sites; four small **sparse** directories covering 147 of 1089 blocks | 133 pointer arrays |
 | Audio | hand-written 14 KiB SPC700 driver, ~1.2 MB of raw BRR | Nintendo MusicPlayer2000, 144 songs, ~0.8 MB PCM |
 | Filler (runs of 256 bytes or more) | **2,380 bytes in 6 MiB** — 0.038% | 344,488 bytes in 8 MiB — 4.1%, plus a 49.6 KiB tail |
 | Shared data | — | **2,479 bytes**, 0.03% — but one of them is a 1 KiB metatile table |
 
 Two structural facts carry most of the weight.
 
-**The 1995 cartridge has no file system.** Every asset is fetched by putting a
-literal cartridge address into registers and calling one decompressor. That
-makes the ROM a flat address space held together by immediates in code, and it
-is the sharpest single contrast with the 2003 build, which uses ordinary pointer
-directories throughout.
+**The 1995 cartridge has no file system.** The usual way to fetch an asset is
+to put a literal cartridge address into registers and call one decompressor;
+the four local directories that do exist are sparse three-byte tables covering
+147 of the 1089 blocks. That makes the ROM a flat address space held together
+by immediates in code, and it is the sharpest single contrast with the 2003
+build, which uses ordinary pointer directories throughout.
 
 **The 2003 cartridge is a rebuild, not a port** — every layer was replaced with
 the platform's stock equivalent — **but it inherited the world data.** A
@@ -117,11 +118,11 @@ Claims in these documents are labelled:
 | SPC700 boot payload | Verified | 14,551 of 14,551 bytes accounted for |
 | Credit roll format | Verified | 22 / 22 records, width byte checks out |
 | BRR sample map | Consistent | validated by decoding to PCM, with a negative control |
-| Sound directory at `$E8:0000` | Verified | 100 / 100 entries decode; entry 100 does not |
+| Directories (4 sparse tables) | Verified | 147 / 147 populated slots decode; each table ends cleanly |
 | GBA header, crt0, compression, M4A table | Consistent | scans reproduced in `reports/` |
 | SNES ↔ GBA shared data | Verified | exhaustive 32-byte window comparison |
 | The Japanese script and its font | **Open** | not located |
-| Indexing of the ExHiROM extension | **Open** | 817 blocks, no directory found |
+| Indexing of the ExHiROM extension | **Open** | 20 of 817 blocks indexed; 797 unaccounted for |
 | Streamed vocal / voice audio path | **Open** | ingredients identified, path not isolated |
 
 ## A note on the credits

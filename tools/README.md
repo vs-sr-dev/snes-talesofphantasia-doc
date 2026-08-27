@@ -18,7 +18,7 @@ A 512-byte copier header, if present, is stripped automatically.
 | `dis65816.py` | small 65816 disassembler with SNES register annotations |
 | `top_lzss.py` | the cartridge's own block codec: decode one block, or `--scan` the image |
 | `res_calls.py` | recovers the resource list from the decompressor call sites |
-| `dir_scan.py` | finds directories of packed blocks (runs of long addresses that all decode) |
+| `dir_scan.py` | finds **sparse** directories of packed blocks — runs of long addresses that decode, with `$00:0000` allowed as an unassigned slot |
 | `spc_boot.py` | decodes the SPC700 boot payload into its transfer list; `--dump-dir` writes the chunks |
 | `brr_scan.py` | locates BRR sample regions by header-chain plausibility |
 | `credits.py` | decodes the credit-roll pointer table and its two-line records |
@@ -37,7 +37,7 @@ python tools/snes_header.py  "$TOP_SNES" > reports/snes-header.txt
 python tools/rom_map.py      "$TOP_SNES" > reports/snes-rom-map.txt
 python tools/top_lzss.py     "$TOP_SNES" --scan > reports/snes-block-scan.txt
 python tools/res_calls.py    "$TOP_SNES" > reports/snes-resource-calls.txt
-python tools/dir_scan.py     "$TOP_SNES" > reports/snes-directories.txt
+python tools/dir_scan.py     "$TOP_SNES" --min 5 --verbose > reports/snes-directories.txt
 python tools/spc_boot.py     "$TOP_SNES" > reports/snes-spc-boot.txt
 python tools/brr_scan.py     "$TOP_SNES" --min 200 > reports/snes-brr-regions.txt
 python tools/credits.py      "$TOP_SNES" > reports/snes-credits.txt

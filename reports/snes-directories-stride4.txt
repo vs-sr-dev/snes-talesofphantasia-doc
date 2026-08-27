@@ -1,5 +1,8 @@
-# runs of at least 6 consecutive 4-byte long addresses whose targets
-# all decode as blocks
-# table       entries  target banks                 unpacked bytes
+# sparse directories of packed blocks
+# a slot is either a 4-byte long address that decodes as a block,
+# or $00:0000 meaning an unassigned resource id
+# minimum 5 populated slots per table
 
-# 0 directories
+# table       slots  filled  null  target banks      unpacked bytes
+
+# 0 directories, 0 populated slots

@@ -4,13 +4,14 @@ Reports: [`snes-resource-calls.txt`](../reports/snes-resource-calls.txt),
 [`snes-block-scan.txt`](../reports/snes-block-scan.txt),
 [`snes-rom-map.txt`](../reports/snes-rom-map.txt)
 
-## There is almost no file table
+## There is no global file table
 
 The structural fact that shapes everything else about this cartridge: **there
-is no global resource directory, no index, no archive header.** With one
-exception documented at the end of this page, an asset is fetched by putting
-its cartridge address in registers as immediate operands and calling the
-decoder.
+is no global resource directory, no master index, no archive header.** The
+usual way an asset is fetched is by putting its cartridge address in registers
+as immediate operands and calling the decoder. Four small, local directories do
+exist — they are documented at the end of this page — but between them they
+account for 147 of the cartridge's 1089 blocks.
 
 ```
         LDX #dest_offset          A2 lo hi
@@ -123,39 +124,78 @@ appended blocks one after another — the closest thing this cartridge has to an
 archive, but with the table of contents living in the code rather than in the
 data.
 
-## One real directory does exist
+## Directories do exist — and they are sparse
 
 [`tools/dir_scan.py`](../tools/dir_scan.py) looks for runs of three-byte long
-addresses (u16 offset, u8 bank) in which *every* entry decodes as a block. That
-is a strict test — random bytes essentially never produce a long run of valid
-block headers — and across the whole 6 MiB image it finds exactly one large
-hit:
+addresses (u16 offset, u8 bank) in which every slot is either an address that
+decodes as a block, or `$00:0000`. The run ends at the first slot that is
+neither.
+
+Allowing the null slot is the whole trick. **The engine's tables are sparse:**
+the slot index is the resource id, and ids that were never assigned stay
+`$00:0000`. A scanner that demands consecutive valid entries splits one real
+table into unrecognisable fragments — which is exactly what happened on the
+first attempt here, and is worth flagging for anyone repeating the exercise on
+another cartridge of this vintage.
+
+With null slots allowed, and requiring at least five populated ones:
 
 ```
-0x280000   100 entries   targets in banks $E8-$EC   411,596 unpacked bytes
+# table       slots  filled  null  target banks      unpacked bytes
+0x01EB3E      80      27      53   $D0-$FF           184,304
+0x028D57       8       8       0   $45-$49            16,384
+0x066BEF      12      12       0   $49-$4A            24,576
+0x280000     100     100       0   $E8-$EC           411,596
+
+4 directories, 147 populated slots
 ```
 
-`$E8:0000` is a **100-entry table**, three bytes per entry, immediately
-followed at `0x28012C` by the chain of blocks it indexes. All 100 entries
-resolve; entry 100 does not, which is how we know the table ends exactly where
-the data begins. Sizes run from 189 to about 7 KB unpacked, the targets sit in
-the audio banks, and the whole set inflates to 402 KiB — the profile of a
-**sequence directory**: one packed music or sound-effect script per entry,
-sitting alongside the raw BRR sample banks that the same region holds
+Full listing, slot by slot: [`reports/snes-directories.txt`](../reports/snes-directories.txt).
+
+### `$C1:EB3E` — a sparse resource table
+
+The largest by span. 27 populated slots scattered through 80, targets spread
+across banks `$D0`-`$FF`, block sizes from 1,024 to 24,256 bytes unpacked. Six
+further null slots follow the last populated one, and then the table runs
+straight into a `JSL $CA134F` at `$C1:EC40` — a clean, unambiguous end.
+
+The shape says a good deal about how the engine was built. A table that is
+two-thirds empty is one whose ids were allocated up front, by category, and
+then only partly used: exactly what you get when a design document assigns
+"slots 0-15 are field maps, 16-31 are battle backdrops" and the game ships with
+half of each range filled.
+
+### `$C2:8D57` and `$C6:6BEF` — two tables of uniform assets
+
+Eight and twelve populated slots, no nulls, and **every entry unpacks to
+exactly 2,048 bytes** — a coherence that removes any doubt about whether these
+are real tables. Their targets sit in banks `$45`, `$49` and `$4A`, which puts
+them in the ExHiROM extension: these are the first confirmed instances of
+extension blocks being reached through an index rather than a literal operand.
+
+Both mix packed and stored blocks freely — `$49:5A00` and `$49:6209` are type
+`$80`, 2,048 bytes in and 2,048 out — which is what a packer does when an asset
+of fixed size refuses to compress.
+
+### `$E8:0000` — the sound directory
+
+100 populated slots, no nulls, immediately followed at `0x28012C` by the chain
+of blocks it indexes. All 100 resolve; slot 100 does not, which is how we know
+the table ends exactly where the data begins. Sizes run from 189 bytes to about
+7 KB and the whole set inflates to 402 KiB. The targets sit in the audio banks,
+between the raw BRR sample banks on either side, so this is the game's
+**sequence directory** — one packed music or sound-effect script per entry
 ([06](06-snes-audio.md)).
 
-Entry 99 is the only block in the cartridge of type `$80` — a stored block, 189
-bytes in and 189 out ([04](04-snes-block-codec.md)).
+Slot 99 holds a type `$80` block — 189 bytes in, 189 out
+([04](04-snes-block-codec.md)).
 
-Two much shorter runs also pass the test, at `$C2:8D57` (8 entries) and
-`$C6:6BEF` (12 entries, all in banks `$49`-`$4A`). Both sit between subroutines
-rather than at the head of a data region. The second looks like a genuine
-local table — the bytes immediately before it are `PLP / RTS` and immediately
-after are more code — but with runs this short, coincidence cannot be excluded.
+Across all four directories the type mix is 120 `$83`, 24 `$81` and 3 `$80`,
+the last being the two 2 KiB entries above and this one.
 
-**Open:** the 817 blocks in the ExHiROM extension still have no directory. The
-same scan with four-byte entries finds *nothing at all* anywhere in the image,
-so whatever indexes the extension is not a contiguous array of long addresses
-in either width. Parallel 16-bit offset and 8-bit bank arrays, or run-time
-chaining from a region start, remain the likely candidates. See
+**Open:** the same scan at stride 4 finds nothing anywhere in the image, so
+long addresses are only ever stored three bytes wide. And the four tables
+together account for 147 of the 1089 blocks — of which only 20 are in the
+ExHiROM extension, against 817 that live there. The bulk of the extension is
+still reached by some mechanism not yet identified. See
 [99](99-open-questions.md).
