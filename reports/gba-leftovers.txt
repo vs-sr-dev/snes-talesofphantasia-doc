@@ -1,0 +1,58 @@
+# Tales of Phantasia (Japan).gba : 8388608 bytes
+
+## $EA (NOP) runs of 8 bytes or more : 1 runs, 8 bytes total
+   0x267CA7     8 bytes
+
+## filler
+   $00 runs >= 256 bytes : 121 runs, 344488 bytes
+   $FF runs >= 256 bytes : 0 runs, 0 bytes
+   trailing filler at the end of the image : 50811 bytes (0.61%)
+
+## duplicated 64 KiB banks
+   none
+
+## printable ASCII runs of 8 characters or more that look like words
+   0x0000A0  PHANTASIA
+   0x000160  PHANTASIA
+   0x009170  AFJFSF\F
+   0x00975C  DFMFVF_F
+   0x009A1A  DFMFVF_F
+   0x009B94   uNF0x`pwhgb
+   0x02C992  lFkFjFiF
+   0x03CBA7  p,K=hIFh
+   0x0449E6  AFRFSF)3
+   0x04DBDB    p/HHDVF
+   0x06E57F  hGF:hPFv#
+   0x075C98  HCGBEFmD0
+   0x08097F  0pcCFsb 
+   0x08AE17  hh!gFOC:
+   0x08E6DF  hh$MFeCi
+   0x08E7E1  FgMgO9hh NFFCt
+   0x08EBD2  "hh CFCC
+   0x08EF79  hh RFBCR
+   0x08FEAF  hh GFGC8
+   0x090369  F4O4Mh IFAC
+   0x093E81  F(O(N4hh MFEC,
+   0x095927  pDx\CMxuCd
+   0x0A3820  lFBIBJhF
+   0x0A89D4  WF$7VFTF
+   0x0AAC47   MFhc@F 
+   0x0ABA61   HCHDAF:
+   0x0ABB51   HCHDAF:
+   0x0B3F2F  FNFnCUED
+   0x0BA36A  SFYdPFAl
+   0x0BCE14  TOPSTACK
+   0x0BDBC8  up     : -1 (high speed)
+   0x0BDBE4  down   : +1 (high speed)
+   0x0BDC00  right : +1
+   0x0BDC0C  left  : -1
+   0x0C0B3C  UUUUUUUU
+   0x0C23A8  -Nlwo`L81/ 
+   0x0C25C1  9MSWaijZC4$
+   0x0C28B3  2LYXXQD2& 
+   0x0C2A3D  0DPMFADA6$
+   0x0C2A61  3EMEADB?0
+   0x0CB5B9  ,UdURiyvpj_RGA1
+   ... (2623 further runs elided; every one is Thumb opcode soup —
+        re-run tools/leftovers.py to see the full list)
+   (2663 runs)

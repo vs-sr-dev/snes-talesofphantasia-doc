@@ -1,0 +1,48 @@
+# ascending ROM-pointer arrays of at least 16 entries : 133 found
+
+# table      entries  first target  last target   entry first bytes
+0x7DCE94     385    0x271088      0x272DC0    $12 x8  $82 x7  $3A x7
+0x5CC1BC     201    0x5282AC      0x57B7E8    $10 x115  $30 x86   (115/201 decode as LZ77)
+0x270AAC     186    0x4BB530      0x4CE45C    $10 x186   (186/186 decode as LZ77)
+0x270DA0     186    0x4CE66C      0x4D0838    $01 x186
+0x659C64     176    0x61A050      0x61B8EC    $43 x176
+0x5CAB74      96    0x598930      0x5A8F50    $30 x73  $10 x23   (23/96 decode as LZ77)
+0x5CFAAC      91    0x471900      0x4727D0    $06 x2  $90 x2  $D5 x2
+0x65B738      91    0x47C264      0x47C65C    $00 x43  $01 x25  $02 x5
+0x7C4DF8      89    0x05AF55      0x068201    $B5 x89
+0x5CB26C      85    0x4EA170      0x500E18    $30 x47  $10 x38   (38/85 decode as LZ77)
+0x5CFC64      81    0x472A58      0x474C6C    $00 x22  $08 x12  $09 x11
+0x0A12AC      79    0x0A171C      0x0A1824    $BA x77  $39 x1  $01 x1
+0x5CCB78      76    0x462858      0x464958    $22 x7  $34 x7  $15 x7
+0x5CFDD8      76    0x474F54      0x477054    $05 x47  $00 x15  $06 x10
+0x5D1124      76    0x477E3E      0x4780FE    $01 x61  $00 x14  $03 x1
+0x5D1284      76    0x47813E      0x4783FE    $00 x56  $03 x18  $01 x2
+0x65B3A4      76    0x47B144      0x47BB18    $00 x69  $07 x3  $03 x2
+0x65D4E8      76    0x47F1EC      0x47FBBC    $0F x55  $10 x17  $00 x3   (1/76 decode as LZ77)
+0x0A3DA8      75    0x0A428C      0x0A435A    $08 x74  $31 x1
+0x0A8CB4      67    0x0A9186      0x0A91EC    $04 x66  $03 x1
+0x5CA710      62    0x566B3C      0x574C54    $30 x43  $10 x19   (19/62 decode as LZ77)
+0x5CA980      62    0x581D38      0x58FEB8    $30 x47  $10 x15   (15/62 decode as LZ77)
+0x028BA0      60    0x028CC2      0x028CD4    $39 x59  $28 x1
+0x5CAF40      60    0x4D0D20      0x4E0BF0    $30 x56  $10 x4   (4/60 decode as LZ77)
+0x087F98      59    0x08810C      0x08813E    $20 x58  $00 x1
+
+# MusicPlayer2000 (M4A) song table
+  table at 0x0C0ED8, 144 entries, spanning 0x0C0ED8-0x0C1357
+
+  # song  header     tracks blocks prio reverb  voicegroup
+      0   0x2525BC      1      0    20      0   0x0C0078
+      1   0x2525EC      1      0    20      0   0x0C0078
+      2   0x25260C      1      0    20      0   0x0C0678
+      3   0x25262C      1      0    20      0   0x0C0078
+      4   0x25264C      1      0    20      0   0x0C0678
+      5   0x252670      1      0    20      0   0x0C0078
+      6   0x25269C      1      0    20      0   0x0C0078
+      7   0x2526C4      1      0    20      0   0x0C0078
+      8   0x2526E8      1      0    20      0   0x0C0678
+      9   0x252708      1      0    20      0   0x0C0078
+     10   0x252728      1      0    20      0   0x0C0678
+     11   0x252748      1      0    20      0   0x0C0678
+    ... 132 more
+
+  distinct voicegroups: 0x0BF07C, 0x0C0078, 0x0C0678

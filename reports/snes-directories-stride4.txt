@@ -1,0 +1,5 @@
+# runs of at least 6 consecutive 4-byte long addresses whose targets
+# all decode as blocks
+# table       entries  target banks                 unpacked bytes
+
+# 0 directories

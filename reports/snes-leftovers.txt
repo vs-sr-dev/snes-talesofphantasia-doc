@@ -1,0 +1,794 @@
+# Tales of Phantasia (Japan).sfc : 6291456 bytes
+
+## $EA (NOP) runs of 8 bytes or more : 49 runs, 526 bytes total
+   0x03BB33    60 bytes
+   0x008787    32 bytes
+   0x00BFB6    30 bytes
+   0x012AA5    24 bytes
+   0x0129A4    20 bytes
+   0x012A6C    16 bytes
+   0x0102A4     8 bytes
+   0x0102E4     8 bytes
+   0x010324     8 bytes
+   0x010364     8 bytes
+   0x010C99     8 bytes
+   0x0128CB     8 bytes
+   0x012906     8 bytes
+   0x01A920     8 bytes
+   0x01A942     8 bytes
+   0x01A964     8 bytes
+   0x01AAA7     8 bytes
+   0x01AAC9     8 bytes
+   0x01AAEB     8 bytes
+   0x022188     8 bytes
+
+## filler
+   $00 runs >= 256 bytes : 5 runs, 2124 bytes
+   $FF runs >= 256 bytes : 1 runs, 256 bytes
+   trailing filler at the end of the image : 1 bytes (0.00%)
+
+## duplicated 64 KiB banks
+   none
+
+## printable ASCII runs of 8 characters or more that look like words
+   0x0026DB  Xd:dWdQdN`
+   0x0029C4  A.AHAbAjArAzA
+   0x0029F4  B B(B0BABPBXBiBqB
+   0x002A2A  C&C.C6C>CFCNCqC
+   0x0045D9  eBmBmBmZu
+   0x0093AE  PSTVWVTSPMKJIJKM
+   0x009FB8  Game Design
+   0x009FC5  MASAKI NORIMOTO
+   0x009FD7  Total Programming
+   0x009FEA  YOSHIHARU GOTANDA
+   0x009FFE  Expression Programming
+   0x00A016  SHIGERU UEKI
+   0x00A025  Graphic Design
+   0x00A035  YOSHIAKI INAGAKI
+   0x00A048  Graphic Design
+   0x00A058  MARI KIMURA
+   0x00A066  Graphic Design
+   0x00A076  YASUYUKI SAWADAISHI
+   0x00A08C  Graphic Design
+   0x00A09C  TAKESHI YABE
+   0x00A0AB  Graphic Design
+   0x00A0BB  YUMIKO NISHITANI
+   0x00A0CE  Sound Programming
+   0x00A0E1  HIROYA HATSUSHIBA
+   0x00A0F5  Music Composition
+   0x00A108  MOTOI SAKURABA
+   0x00A119  Music Composition
+   0x00A12C  SHINJI TAMURA
+   0x00A13C  Director
+   0x00A146  EIJI KIKUCHI
+   0x00A155  Character Design
+   0x00A167  KOHSUKE FUJISHIMA
+   0x00A17B  Starring
+   0x00A185  TAKESHI KUSAO
+   0x00A195  Starring
+   0x00A19F  SATOMI KOHROGI
+   0x00A1B0  Co-starring
+   0x00A1BD  MIKA KANAI
+   0x00A1CA  Co-starring
+   0x00A1D7  KAZUHIKO INOUE
+   0x00A1E8  Co-starring
+   0x00A1F5  KANETO SHIOZAWA
+   0x00A207  Theme Song Lyrics
+   0x00A21A  SHOKO FUJIBAYASHI
+   0x00A22E  Theme Song Composition
+   0x00A246  TOSHIYUKI SEKIGUCHI
+   0x00A264  YUKARI YOSHIDA
+   0x00A275  Music Composition
+   0x00A288  RYOTA FURUYA
+   0x00F494      PPRR
+   0x00FFC0  TALES OF PHANTASIA   5
+   0x016A35  lDjIjNjSjXj]jbj
+   0x021A57  MPMwMMH@C
+   0x02EA9F  T\YklmSSSS
+   0x02EAF5  \cZZZZZZ
+   0x052CCE   n*n0n6n<nBnHnTnNnBn
+   0x056462  bbcwf \i
+   0x056E00  pqrstuvw
+   0x057BFD  DEFGHIJKLM
+   0x057C15  bcdefghijklm
+   0x057CBF  @ABCDEFGHIJK
+   0x057CCE  PQRSTUVWXYZ[
+   0x057CDF  bcdefghijklm
+   0x05F2B3  :p:q:r:s:t:u:&2'2(2)2*2,2-2*r)r(r'r&r66768696:6<6=6:v9v8v7v6vF6G6H6I6J6L6M6JvIvHvGvFvV6W6X6Y6Z6\6]6ZvYvXvWvVv
+   0x08CBBF  Cless Alvein
+   0x08CBCC  TAKESHI KUSAO
+   0x08CBDA  Mint Adnade
+   0x08CBE6  SATOMI KOHROGI
+   0x08CBF5  Arche klaine
+   0x08CC02  MIKA KANAI
+   0x08CC0D  Klarth F. Lester
+   0x08CC1E  KAZUHIKO INOUE
+   0x08CC33  KANETO SHIOZAWA
+   0x08CC43  Solo Piano
+   0x08CC4E  MOTOI SAKURABA
+   0x08CC5E  Character Designer
+   0x08CC71  KOHSUKE FUJISHIMA
+   0x08CC85  Game Designer
+   0x08CC93  MASAKI NORIMOTO
+   0x08CCA5  Total Programmer
+   0x08CCB6  YOSHIHARU GOTANDA
+   0x08CCCA  Expression Programmer
+   0x08CCE0  SHIGERU UEKI
+   0x08CCEF  Graphic Designer
+   0x08CD00  YOSHIAKI INAGAKI
+   0x08CD11  MARI KIMURA
+   0x08CD1D  YASUYUKI SAWADAISHI
+   0x08CD31  TAKESHI YABE
+   0x08CD3E  YUMIKO NISHITANI
+   0x08CD4F  TAKEHARU ISOGAI
+   0x08CD5F  KEIICHI GOTO
+   0x08CD6C  YUJI KANBARA
+   0x08CD7B  Sound Programmer
+   0x08CD8C  HIROYA HATSUSHIBA
+   0x08CDA0  Music Composer
+   0x08CDAF  MOTOI SAKURABA
+   0x08CDBE  SHINJI TAMURA
+   0x08CDCC  RYOTA FURUYA
+   0x08CDDB  based on "Tale Phantasia"
+   0x08CDF5  written by
+   0x08CE00  YOSHIHARU GOTANDA
+   0x08CE14  Package Designer
+   0x08CE25  MINAKO MATSUDA
+   0x08CE36  Sales Promoter
+   0x08CE45  TAKU TSUGE
+   0x08CE50  MAKOTO YOSHIZUMI
+   0x08CE61  MASAAKI KONBE
+   0x08CE6F  YASUHIKO SOGA
+   0x08CE7D  MITSUNORI IKOMA
+   0x08CE8D  MORIKAZU ORIKASA
+   0x08CE9E  RITSUKO AOYAGI
+   0x08CEAF  Theme Song
+   0x08CEBA  YUME-WA OWARANAI
+   0x08CECB  - Koboreochiru Toki-no Shizuku -
+   0x08CEFA  SYOKO FUJIBAYASHI
+   0x08CF0E  Composer
+   0x08CF17  TOSHIYUKI SEKIGUCHI
+   0x08CF2D  Arranger
+   0x08CF36  HIROYA HATSUSHIBA
+   0x08CF51  YUKARI YOSHIDA
+   0x08CF62  Test Player
+   0x08CF6E  H. ISHIMURA
+   0x08CF7A  M. FUJITA
+   0x08CF84  T. ISHIDA
+   0x08CF8E  K. TANIGUCHI
+   0x08CF9B  Y. SADAHIRO
+   0x08CFA7  H. WATANABE
+   0x08CFB3  T. MURAYAMA
+   0x08CFC7  Y. NAGAOKA
+   0x08CFDA  H. ICHIYANAGI
+   0x08CFE8  K. KAWASHIMA
+   0x08CFF7  Debugger
+   0x08D000  Y. NATORI
+   0x08D00A  N. SAITO
+   0x08D013  M. KUSANO
+   0x08D01D  T. CHIDA
+   0x08D026  R. SAKAMOTO
+   0x08D032  T. NONAKA
+   0x08D03C  A. KOYAMA
+   0x08D046  K. TAKAHASHI
+   0x08D053  M. ISHII
+   0x08D05C  K. TAKAHASHI
+   0x08D071  T. KIUCHI
+   0x08D07B  A. IKEDA
+   0x08D084  T. KANEMATSU
+   0x08D091  S. KAKUTA
+   0x08D09B  S. MASUKAWA
+   0x08D0A7  W. YASUDA
+   0x08D0B3  Special Thanks
+   0x08D0C2  OFFICE TWO-ONE
+   0x08D0D1  AKIYO KATO
+   0x08D0DE  VICTOR ENTERTAINMENT,INC.
+   0x08D0F8  SHIGEKI IMAI
+   0x08D113  SUSUMU NAKAMURA
+   0x08D125  YOMIKO ADVERTISING INC.
+   0x08D13D  MIKIO NISHINO
+   0x08D14B  NOBUYUKI TAKABAYASHI
+   0x08D162  Co-producer
+   0x08D16E  SHINICHIRO OKAMOTO
+   0x08D181  TAKEFUMI HYODO
+   0x08D190  JUN TOYODA
+   0x08D19D  Producer
+   0x08D1A6  SHIGERU YOKOYAMA
+   0x08D1B7  YOICHI HARAGUCHI
+   0x08D1CA  Executive Producer
+   0x08D1DD  YASUHIKO ASADA
+   0x08D1EE  Director
+   0x08D1F7  EIJI KIKUCHI
+   0x08D206  Created by
+   0x08D211  1995 WOLF TEAM
+   0x08D222  Produced by
+   0x09D8C6  klm~opqrstuv
+   0x0D10C8  44nnLLYY
+   0x0D3BAF  #YAGpXx_
+   0x0E6FA0  p$pdhdpdt 4
+   0x0E73D0  88pppp  
+   0x0F07A0  maeawq716060;8
+   0x0F11A0  JBmaeawq716060;8
+   0x0F17C0  JBmaeawq716060;8
+   0x0F1E60  VF_G_GMGMGMGmg%'
+   0x0F2640  JBmaeawq716060??
+   0x0F2C60  JBmaeawq716060??
+   0x0F3260  JBmaeawq716060:8
+   0x0F9A96  JjjjbbbbBbCC
+   0x0FA7BA  onnllhlh.
+   0x0FA86D  ;8y8}lhlhlhhhhhhhhhhh
+   0x0FA8B2  hhHHDDllll
+   0x0FAD56  ppXXXX8888,,`
+   0x0FEAD1  <284xdpH
+   0x0FF1F3  OOOOOOOO
+   0x10EA70  m`WpWpGrKzKzKz?
+   0x10FA7E  ~DnBgBcA
+   0x125A64  KbSbOl_r
+   0x125D81  XojOJmH~x
+   0x12B278  pppp8888
+   0x12F708  JbjbXPh@
+   0x12FB80  YA, vpYX
+   0x133459  lhlHhHHH
+   0x1357B1  8888llll
+   0x1357E8  Bllll8888
+   0x1358C9  ssssssssssss
+   0x135949  pppp888888888888p p 8
+   0x13598D  ssssssssssss
+   0x135A09  888888888888pppp8
+   0x1399D1  p`rppp00
+   0x13A5A9    pppPpPpP8888
+   0x13A89D  x@WxPhph
+   0x13D9B8  hJJBJBbBb
+   0x13EE01  CK]MOOG_
+   0x1401A6  8888pppp
+   0x140A02  hhhh4444::zz55`
+   0x140A9A  OOOogoPP08
+   0x140AD0  gggg'w777737
+   0x140AE2  jjjjvv6666
+   0x142142  hhTTuu..
+   0x14F228  v$vvvvTT
+   0x14F80A  00XXxx00
+   0x15BC2C  vvttkkohnkno
+   0x166F8A  spSPSPK@
+   0x167BDE  h,,LLddj
+   0x1695ED  ZSlcyc]G
+   0x174601  yWxWx^qg
+   0x17870A  QPpphxQY
+   0x178ACC  ttprXZHJ
+   0x185F34  00aaaaaa@B
+   0x189DA6  88xxpphh
+   0x19205D  AAAAAAAAAAAAA
+   0x19209A  AAaAAAACACACaCaC 
+   0x19219A  fLjHjHjhj
+   0x1924DB  AAAAAAAAA
+   0x19251A  AAAAAAAAAaAaAcac
+   0x19255A  CCCCCCBBBBBBBBbR 
+   0x19259A  BRBVRVrVRVRVRVR^!
+   0x19269A  eDeDgEoEm
+   0x19289A  @A@aAaAaaiIIAAAI
+   0x19295A  aIiIIIII
+   0x19299A  kKjNjNjNjNjNmLmL0
+   0x192FE2  ffFFVGVG
+   0x1989E0  __mmjk:;
+   0x19DCF0  FFDDCCBB
+   0x1A20A0  LLffffvvww
+   0x1A4E77  w6gWkzoxo
+   0x1A4F55  B0FsJRJRF1FqJ
+   0x1A5828  BpBhBhBh
+   0x1A91A4  -/lnlnmo
+   0x1B2414  ppxxxxxxppxx
+   0x1B2F71  ,@hGcHPIAl`xp50
+   0x1B6410  00HHHHHHHH00
+   0x1C2490  nnnn/,=,t
+   0x1C95EF  LHmHmLmLmlolol
+   0x1CF021  qqaaAAH@:
+   0x1D256F  Psssrsrq
+   0x1D5F78  BuUsSiAm
+   0x1E1D40  /#_iS@NN_SsaSaSA/
+   0x1E5CFB  wwggllee
+   0x1E65AF  FFff..//
+   0x1E6C0D  pppppppprr
+   0x1E6D17  88pppppp
+   0x1E6D5F  pppppp88@
+   0x1E6E17  88pppppp
+   0x1E6EDF  pppppp88@
+   0x1E70DF  pppppp88@
+   0x1E70FD  pppp8888
+   0x1E72DF  pppppp88@
+   0x1E72FD  pppp8888
+   0x1F0BC9  206267wppaa<
+   0x1F755C  hdfhsggq7qbbf
+   0x1F7604  eec_dfccf
+   0x1F76A2  ?qegttr3
+   0x1F76E2  dpqsthh@
+   0x1FA629  PPhhttrzrz
+   0x1FCF6F  xxxxxx00
+   0x2098EE  ffBBbbpp
+   0x209969  Dddhh880
+   0x22003D  42JGfDQ 
+   0x225B57  B"DSTVVL
+   0x255FE4  "!DDZETVVffFUZTD2
+   0x2560E4  j1#44CEUSjdDD4AC
+   0x25610E  QVwjEV6evvUfjFDD1@
+   0x25613A  RUeGz3CC3B3#2j
+   0x260813  224ZssVr#
+   0x265181  /c@3BaZo
+   0x26F096  D$T32ejDcR
+   0x28E9D5  9Dospmra
+   0x2B5932  /.KHJE$SD
+   0x2D090D  HQIHI8P9
+   0x2D1226  HQQ AHQI
+   0x2D16FC  bcdtstxx
+   0x2D1739  JSTE Ejkl
+   0x2D3506  bb6bbbcd
+   0x2D3830  56bjklxxx
+   0x2D767C  !FGUVVVO5
+   0x2D7CDB  cd57!FFbcdklx
+   0x2D8DBB  H EF =EFFFbbcdkl
+   0x2D96B3  H BCCD!I
+   0x2DA030  HQIHI8P9
+   0x2DA9B3  bb6bbbcd
+   0x2DC27B  GGFHHILK
+   0x2DC4CC  v0JICBABC
+   0x2DD5E5  CYEZUZEAgYEY&
+   0x2DD604  UWFYAWCU
+   0x2E081F  HQIHI8P9
+   0x2E11A2  bb6bbbcd
+   0x2E7E82  FICda20Y
+   0x2E9604  77ooOOOOii##33
+   0x2EAD3E  (g8GHWXg
+   0x2EB168  W(g8GHWXg
+   0x2F187E  690ET0EPPV
+   0x2F18B7  WUUXXVYY
+   0x2F18FB  3FOFOzDzDF|F|-
+   0x2F1ACC  JDJDeeee
+   0x2F4D46  ~YE-ZTCZ
+   0x2F605B  HaTa:QB#H
+   0x2F7098  ZaMzPHMv
+   0x2F70AA  iDONPHMv
+   0x2F70D0  iDONZaMn
+   0x2F711A  QUZ`zYKz
+   0x2F72F7  mtUv^IMn
+   0x2F73BC  nMzUuZ]v
+   0x2F744B  Uw[zaNUZ
+   0x2F7487  iGOniGOZ
+   0x2F7490  nMziDvUZ
+   0x2F74C4  ZatOUNUZ
+   0x2F757E  Uw[zaNxM
+   0x2F75CE  kMuEZ]Li
+   0x2F75D7  rcWMzkMz
+   0x2F76C0  mZuvoLYJ
+   0x2F76E0  kMuEUxMU
+   0x2F776C  NONzXwLa
+   0x2F7775  NMoLajvn
+   0x2F79C2  ZaMz^GLU
+   0x2F7B51  tZaiGzXM
+   0x2F7DE0  PHM]MuuE
+   0x2F7F8C  bOaZaMSM
+   0x2F803D  NOZQwoza
+   0x2F827E  TIz[vBBB
+   0x2F8287  ocJMBBBBBB
+   0x2F8516  MZtOzB[wUa
+   0x2F861C  hQzwzTIU
+   0x2F8640  UPSzYKP`zO
+   0x2F8676  YYhQzTIU
+   0x2F8697  YJP\PhQzTIU
+   0x2F86C4  kPRP`zYKPTIU
+   0x2F86D1  kPRPYKPg
+   0x2F86DC  kPRP[zw_g
+   0x2F86E6  kPRP`zUPg
+   0x2F8A8E  <u=uBuCuDuEuFuGuHuIuJuKuLuMuNuOu
+   0x2F8FE2  0u1u2u3u4u5u6u7u8u9u:u;u>u?u@uAuPuQuRuSuTuUuVuWuXuYuZu[u\u]u^u_u`uaubucudueufuguhuiujukulumunuoupuqurusutuuuvuwuxuyuzu{u|u}u~u
+   0x2FEA2C  0u1u2u3u4u5u6u7u8u9u:u;u<u=u>u?u@uAuBuCuDuEuFuGuHuIuJuKuLuMuNuOuPuQuRuSuTuUuVuWuXuYuZu[u\u]u^u`uaubucudueufuguhulunuoupuqurusutuuuvuwuyuzu{u|u}u~u
+   0x2FEF21  B,BPBfB~B
+   0x2FEF35  C"C:CRChC
+   0x2FEF53  D0D>DnDvD
+   0x3028B7  PPPPPPp@
+   0x303053  HHHHHHHHH
+   0x3034F3  HHHHHHHHH
+   0x303582  wHKRbSJJKHpG@
+   0x3037C2  rRSRrRSrRRrS
+   0x303B23  yHHKxHKHJyI
+   0x303ED3  HHHHHHHHH
+   0x303F63  zLKJzJKHxI
+   0x3042F4  HHHHHHHHH
+   0x304603  rQWQwQSRRtT
+   0x304776  PPPP  0PH
+   0x304AE2  yIIIyIIIy
+   0x304E43  {IIOxKJJKz
+   0x305523  xKHHKHHIIzH
+   0x3059B2  HHHHHHHHHHH
+   0x305B12  xHHxHHHxHHHH
+   0x305BB2  pPPPPPPPPP
+   0x305D95  PPPPP  PP
+   0x305E36  PPPP0  P
+   0x306082  zKJW`QKJJSBBC
+   0x3062C7  UUUUUUUU
+   0x306402  wPRQwPSuYURrT
+   0x3064E3  rWVZSRRSRrR
+   0x3068A3  pRRQQPWPpP
+   0x306F93  HHHHHHHHHH
+   0x307812  HHHHHHHHHHH
+   0x307D61  yIIQaQIEEEIQAC
+   0x307DA3  yIIIHKzJ
+   0x307E03  tXWUUVTt_
+   0x307EA3  yJHIHKHHxH
+   0x307F92  HHHHHHHH
+   0x307FD3  HHHHHHHHHH
+   0x308113  xHHHHHHH
+   0x308252  HHHHHHHHHHH
+   0x308501  xHHKxIKyIIIx1J
+   0x3086E4  yJJHHHHxH
+   0x3088E1  sRTWibT[PW`ABM
+   0x308CD5  HHHHHHHH
+   0x309224  pWTWPSPWqR
+   0x3093E4  yKIKJKJ{B
+   0x309652  xHHHxHHxHHHH
+   0x309872  xHHHxHHHxHHH
+   0x309C22  xHKxKHxKHx0IH
+   0x30A563  zKJKJKJKx@
+   0x30A5B6   xHHHxHHx
+   0x30A902  B_B_@OHOGGJR
+   0x30A981  sRSRc`WQSTaBDA
+   0x30ABC3  pWTTtT_PQqB
+   0x30AD92  HHHHHHHHHHH
+   0x30AE61  rQPgaVPWUeMJBL
+   0x30AF53  PPpPpPPP
+   0x30B163  zKLLxHHHHx
+   0x30B1A3  yIIIIIIyG
+   0x30B383  xIHKxIIIIyI
+   0x30B801  rWRWpWUwPTTUPW
+   0x30BAF3  HHHHHHHHHH
+   0x30BB03  BJJRvKRRj{J
+   0x30C173  HHHHHHHHH
+   0x30C2F3  HHHHHHHHHH
+   0x31B43E  DjfBc2131
+   0x31B549  "C33jcDB
+   0x31CE5C  4Cjde$3C
+   0x33610F  Gb:QUUreCRAJ
+   0x336183  EFuZEc5UVtUdZT
+   0x3B57F3  PVTf.SZMOW
+   0x3BCD74  N0b"VFDC0L
+   0x3CA5BD  ,/!AvRA/
+   0x3D0BC4  AuPuDuPI
+   0x3D25BB  EUTUUUUK
+   0x3E33B4  Ggcwuuff
+   0x3E34C2  5UEREE2U
+   0x3E357F  TCFS4dB%
+   0x3E3645  WeWDdC24
+   0x3E5591  3B5XVcTC
+   0x3E9405  |FQNaK02
+   0x3EA3D6  23333Efzd5%WtUGfz4C3EFF3$jTuT
+   0x3EA434  3!"z"#3DDCUgzTDVWUUWezdD3UTcD4jweD 
+   0x3EA495  3FdS2z1ABCDEFUzETdfeWVfzuUeVffefzfVCBC54BjTCC"
+   0x3EA502  3DUTzUDScdVUUzTU5STTUVzUTT
+   0x3EA51E  4CCjuE31
+   0x3EA562  #"3#TFTztdtVVuvgzfWWVfevgzuvTT%5E4jueD2 "
+   0x3EA5C8  245FzDddVUfWWzVefVUufvzvfUUDTUEzS43"1
+   0x3EA62C  "DDzEDTUTefUzuetfUufgzffUUDSUDzCC3"
+   0x3EA68F  #44zECSTTUTezUdeUdefWzvfeddUUFzEDD3#""
+   0x3EA6F2  5EfzC444DCU6zEEF5TFFFzefFEEE5EzE4C3""!!jRA"
+   0x3F1224  2$DDDUFJ
+   0x3F1239  224BJFUEgFfE$JEDEdEQsDZP2
+   0x3F12D3  #33Z%BCRCc4DZD5STDTDFZ&65EDTSUZ4SUC4DD4ZCCQC4#4
+   0x3F132A  !B3BSSjdUUuffgfjfuueUe4Bj3! 
+   0x3F1373  34EEVZ$$$3CBSCZDCD4RSCSZDD55&%54ZCSCSS53CZCRC2BR$2JF5TDBAB#J P
+   0x3F13CB  ""334CUj5TeGFeeejeVETcCB#j
+   0x3F4185  #4EEfWjfuuT3
+   0x3F83C4  00HHIIJJ
+   0x3F90C9  pppppx88
+   0x3F95FD   #&)+.024679;<>?ABDEFGIJKLMNOPQRSTUVVWXYZZ[\\]^^_``aabccddeeffggghhiiijjjkkkllllmmmmnnnnnoooooooopppppppppppppppppppppoooooooonnnnnmmmmllllkkkjjjiiihhgggffeeddccbaa``_^^]\\[ZZYXWVVUTSRQPONMLKJIGFEDBA?><;976420.+)&# 
+   0x404CC9  C?w/KsMc
+   0x405D05  ZzXY01qr
+   0x40F494      PPRR
+   0x40FFC0  TALES OF PHANTASIA   5
+   0x414780  prpvo`f n
+   0x4185E7  ll  nnrr
+   0x41C354  aaamamaa
+   0x41F3C5  ?gokWtSI
+   0x4205D9  _EVIVNVRVWV[V_V
+   0x420C32   i i i iAmbq
+   0x420C52   i i i iAmbq
+   0x42A752  GEGEgeWUtW{M{G
+   0x42B318  oooooono
+   0x42B350  onnnmoomnono
+   0x42D5B8  08 0apGd
+   0x42DA76  DbtrTRTRTR
+   0x42FFF0  CzDEFGHIJKLM
+   0x43EB46  < pHpH  
+   0x445527  GDCBIAM@e
+   0x44A3C0  NcUakA(b
+   0x450197  C\CPCYGX
+   0x450997  C\CPCYGX
+   0x450A97  C\CPCYGX
+   0x450B97  C\CPCYGX
+   0x450D97  C\CPCYGX
+   0x450E97  C\CPCYGX
+   0x450F97  C\CPCYGX
+   0x451397  C\CPCYGX
+   0x451497  C\CPCYGX
+   0x451697  GPGXGAGP
+   0x451795  @XGPGXGA
+   0x452682  JJVVUUeeggGG''
+   0x452886  66zzzzVVTT0qq
+   0x452C04  :z6vooeeRR
+   0x45CFE4  11zxzxg`
+   0x45DB00  IHIHIHI@KBSRsrut
+   0x45E00F  0aaAACCCCff
+   0x45E044  QAEDBBZX
+   0x45F0C5  oogg____
+   0x45F6C5  oogg____
+   0x462F28  `pPXHHhl
+   0x465E84  8 ZqOt.4
+   0x472EA4  vvvv228822
+   0x474241  ..nooww&f
+   0x474340  .nooww&f
+   0x474441  ..nooww&f
+   0x47B8F0  jajaicao
+   0x481682  UOrkXO}E
+   0x4848A8  ,n8jjkzke
+   0x490922   hhlPVDV
+   0x490A24   hhlPVDV
+   0x490B22   hhlPVDV
+   0x490F22   hhlPVTV
+   0x491024   hhlPVTV
+   0x491122   hhlPVTV
+   0x494850  PQBSRRLBccTTRS
+   0x49494F  P__PQBSRRLBccTTRSt
+   0x494A4F  P__PQBSJZLNBC
+   0x494B55  OLLBBlla`qp
+   0x496201  JHjhba  
+   0x496961  Gp6pQpwpW0W8
+   0x49713B  TW9xDgRP@
+   0x4A2DF4  YXIHYhnh.hIHK
+   0x4A5BBB  @cLyN_ENJ
+   0x4AFFF1  CzDEFGHIJKL
+   0x4B0782  cwHkk\kH
+   0x4B2A16  cccccccccc
+   0x4B2B12  ||ttddudggffll
+   0x4B4AD0  % WPvp, 
+   0x4B4B50  $ VPvp, 
+   0x4BA429  PEPGPHiDiEiGiH`E
+   0x4BA442  HTITJTKYIYJYK^I^J^KcIcJcKhIhJhKmImJmKuIuJuK
+   0x4BA484  KNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz
+   0x4CF521  0*DYCDW/
+   0x4D81AB  AmAyCqCa
+   0x4DB689  wpppqpw5
+   0x4DC317  WXRXwxU_XUYuy
+   0x4E4097  SRQQpqyx
+   0x4E4594  KhOzkz<C
+   0x4E47A4  hkX{qrps
+   0x4E4B74  Nhz|JlJx
+   0x4E4B98  kjRRcbpw
+   0x4E51D9  PPRPrpzx
+   0x4F114E  oo..ffdd
+   0x4F241B  {NkKjKhO
+   0x4F27D6  (psijkjR
+   0x4F5500  RLWJwXw,
+   0x4FA670  '///oogo
+   0x500AF7  0606xyxyz
+   0x506C7D  jkjkno_no|
+   0x50923E  @G4_NQkQj
+   0x50D6A3  WP^PXQXR
+   0x510346  fGfEgeg%
+   0x519B13  tP~JnJtX
+   0x51F89E  lmSno@Ay
+   0x5205BF  :TzDjFh/
+   0x525573  ppTlXhDx
+   0x528B6B  #IYfodo 
+   0x5332D9  `abcjkl?mnodfg
+   0x533373  60^s TUVWA
+   0x538145  34z"vyRRl
+   0x538199  s~mmKKmkm
+   0x53BADC  Udett8n8
+   0x53F022  Z3sNNN) 
+   0x540317  33prqw33
+   0x5420AB  tpLdxPl<
+   0x5421F9  ?ttXXHH,
+   0x5431AF  STSThij]k
+   0x5444B8  SSTh/ijkSS
+   0x5455CE  3HSTh $4
+   0x545AC3  sppp8000
+   0x5474C3  DlKmBclLt
+   0x547B7B  F,Xgutgf
+   0x547B84  utfXutdZ
+   0x547F04  mYXihnEE
+   0x547F3B  noondgtw
+   0x5480CA  QdetZde[
+   0x548176  O^XNOY_F
+   0x54D194  fexudevu
+   0x54D5A9  jlj|zJKJ
+   0x54E498  QQXYQQZ[
+   0x54F7C5  GHI?JKLMNO
+   0x54F7D4  PQRSTUVW
+   0x54F7FB  hi?jklmno
+   0x54F809  pqrstuvw
+   0x55049F  d`bprccs
+   0x5504BA  rbbra`qp
+   0x5504F9  edFHGXWH
+   0x5505E2  raBqRCbS
+   0x55176E  QTnP STgT
+   0x552BEA  iCDSWEFW
+   0x553F34  67dgHH:(
+   0x553FBE  `bckloV 
+   0x554042  tuHII0 A
+   0x5549B8  ccss*A:Q
+   0x5549CA  7arbbra`
+   0x554A36  FGVJFJKZ
+   0x55529B  uv?fefeee
+   0x555635  fHvXIfYv
+   0x555651  SSccssBB
+   0x555988  ra`qpJKJ
+   0x5580E2  edutcbsr
+   0x55991A  VPjXaXYZ
+   0x559ABF  _0LM0_MhijkV
+   0x55A0A3  AOQGFWV@
+   0x55AA0C  zLlzzLkz
+   0x55AB38  YHHXXIKM
+   0x55C84D  xwfHvXIf
+   0x55D4E8  1@ACEEUU
+   0x55D4F1  DCTSBARQ
+   0x55D503  eeuudcts
+   0x55DE68  detgdefu
+   0x55E36A  LM0_MhijkV
+   0x56041C  gfwvedut
+   0x560425  cbsra`qp
+   0x561FF2  ,-./MNOk
+   0x56225B  `PaPWhPc
+   0x563A6A  Hhhcxyh`
+   0x56429E  beoffgdV
+   0x5646AD  tst& cdef
+   0x5646C2  lmn_0cdcd
+   0x564C54  TDCBSRB(
+   0x565103  fwvfa`qp
+   0x5671B1  jklmnors
+   0x567E7D  dcd*0efcd
+   0x567E90  lkl*0mnkl
+   0x5689FD  V0.ZRbT3D
+   0x56944C  pA_3PRSP
+   0x569C8D  xJLNSRcb
+   0x56A608  ooon pjl
+   0x56B025  RSPSPQRQ
+   0x56B7D3  yDjSlmTS
+   0x56C0EA  nhgmlfek
+   0x56C0FD  otqvssxx
+   0x56C106  rqwvpout}
+   0x56C4BB  FGNOK   
+   0x56C742  Spqrqs13
+   0x56CD5F  ijjk `pqr
+   0x56CE2A   _2dddfoJJJm
+   0x56D191  ,,,IoJJJK,
+   0x56E018  JNBDFHJL
+   0x56E021  Jlbdfhjl
+   0x56E3B7  JNBDFHJL
+   0x56E3C0  Jlbdfhjl
+   0x56EA63  DFLNpr|~uuwwqpsrHJ@Bxz
+   0x56F7BD  Utvuvu+3
+   0x56FFA9  ~vtzxwvu
+   0x5742D9  soogcGUs
+   0x5749C8  22>5egik
+   0x57A55F  p_p?WpwPwP
+   0x5809B2  SSWW6767
+   0x5858EF  SRqpJJIx
+   0x58C768  `oqpqpzx
+   0x58DA28  jdglwloun
+   0x58EABD  OxO~OvGx
+   0x58FD72   (HIAA8q:
+   0x596740  dcdccTUt
+   0x596808  C2DYCO22D
+   0x598004  APohipqo
+   0x598263  Utvuvu+3
+   0x59990D  8 DQOPu0{0
+   0x59A5FE  jL88MNMN
+   0x59ABAB  ]lPwQ./X
+   0x59D36C  LBCKcf:,
+   0x59D983  r  ikhkhcj6
+   0x59DC14  0hijisjk
+   0x59DC2A  0pqrqsrs
+   0x59E885  mYXihnEE
+   0x59E8BC  noondgtw
+   0x59F24B  `bprccss
+   0x59F29D  FHGXWHln
+   0x5A00DD  [ZkjRTVX
+   0x5A2B23  ETUFHJLN
+   0x5A3A9F  ZTM.QNWXZ
+   0x5A45B0  utcbsra`
+   0x5A5785  Ifogfg0`
+   0x5A5F39  klmQRPsQRD
+   0x5A70B9  Z[ZkjYXi
+   0x5A7707  ck 8AJ = oRSbk
+   0x5A7727  89AAIJtu
+   0x5A79DC  1TUVW  d
+   0x5A79FA  ^_8:lmno
+   0x5AB009  qbdfhjln
+   0x5AB0CB  [ZIHYXGF
+   0x5AB0D4  WVEDUTCB
+   0x5AB0F0  ihyxgfwv
+   0x5AB0F9  edutcbsr
+   0x5AB2FD  oMKK,#10/
+   0x5AB841  @ABCDEFG
+   0x5AE9E2  YXYX@4x4TU
+   0x5AEB8C  TMYYZ,0o
+   0x5AF502  0^moGoon
+   0x5AF7DE  efglmno,h
+   0x5AFCB0  Phij12?345612
+   0x5AFCC3  P:defgde
+   0x5B079E  LowLLLP9
+   0x5B1488  RSCCRSDF
+   0x5B1491  HCXY@AIQ
+   0x5B19F3   aBaTq 1
+   0x5B1D07  h13pqrqr
+   0x5B1E07  BDS@BPRv
+   0x5B1FD8  P`abcdef
+   0x5B2F10  IIJoAAJ(
+   0x5B3B1B  1TUVW Jl
+   0x5B3B37  8AAAJ(HJ
+   0x5B3E4A  PRSPSPQR
+   0x5B44EC  ?DELM89H
+   0x5B5FA5  NGFHIGFE
+   0x5B6DB6  @BDDTTCB
+   0x5B6DBF  SRA@QPcJ
+   0x5B6DF0  RBeeuuSR
+   0x5B7460  NGFHIGFE
+   0x5B75D4  @BDFHJLN
+   0x5B75DD  `bdfhjln
+   0x5B852A  TJJKJ @r
+   0x5B89F0  ---OVNWN
+   0x5B9048  Ipqtyxyx
+   0x5BA062  EDUTDCBS
+   0x5BA4BA  BLM9DBCC
+   0x5BB122  hjGFWVEDUT
+   0x5BB144  gfwvedut
+   0x5BB164  KJ[ZIHYX
+   0x5BB184  kj{zihyx
+   0x5BB727  ~vtzxwvu
+   0x5BF60D  JLN`bdfh
+   0x5CDEE9  vwha_@pH
+   0x5CEAD1  IwDoSwh:
+   0x5CEF96  6Qzycrqx8
+   0x5D60FB  3m$8eqCS
+   0x5D6F0C  sPspsxs~
+   0x5D9253  wvUTUTe]d
+   0x5DE5DD  haFa2XFrE
+   0x5DE66B   PibA1~1
+   0x5DF0CE  >NV:NTMN
+   0x5E2874  DEDUTCBS
+   0x5E2886  bdedutcb
+   0x5E28BC  DFFHJKJ[
+   0x5E28C5  ZIHYXGFW
+   0x5E28CE  Vdffhjkj
+   0x5E28D7  {zihyxgf
+   0x5E29C7  QHibrqa'
+   0x5E3BEA  HIJKLMNO
+   0x5E550B  CBSRa`qp
+   0x5E57DD  bdfhjla`
+   0x5E5840  KJ[ZIHYX
+   0x5E5849  GFWV@BNO
+   0x5E585B  j{zihyxg
+   0x5E733A  ABCDEFG7
+   0x5E734C   HIJKLMN
+   0x5E738B  abcdefgW
+   0x5E808D  FHJLN`bd
+   0x5E8859  .@BDFHJL
+   0x5E8862  N`bdfhjl
+   0x5E88ED  ZIHYXGFW
+   0x5E88F6  VEDUTCBS
+   0x5E8911  zihyxgfw
+   0x5E891A  vedutcbs
+   0x5E8A72  KLMNOde(
+   0x5EA4E0  hijklmno
+   0x5EA4F2  qrstuvwg
+   0x5ED33E  `bdfhjln
+   0x5ED3C4  BDFHJLN`
+   0x5F0434  pXXX8(    
+   0x5F1D68  $ JBJBtd
+   0x5F1F60  ZZii,,..
+   0x5F2828  D@  HHpp
+   0x5F2FD3  zXxxrxqrbyi<,7 
+   0x5F4AC2  3/qOrOvO
+   0x5F51A4  nnkiwwwwonM
+   0x5F5B61  :a1lluy3q60
+   0x5F6958  lfLFddXL
+   0x5F6B52  hLhLhLhL
+   0x5FBB14  TTVV"vWW
+   (760 runs)

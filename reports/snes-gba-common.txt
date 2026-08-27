@@ -1,0 +1,26 @@
+# Tales of Phantasia (Japan).sfc  vs  Tales of Phantasia (Japan).gba
+# byte-identical runs of at least 32 bytes
+
+# b-offset   a-offset   length  entropy
+0x69DBA4   0x2F1800     1024    7.20
+0x26C2C4   0x0B20B5      396    1.56
+0x26C451   0x0B2242      372    3.32
+0x27544B   0x0430FD       93    3.51
+0x261691   0x2FE637       63    3.44
+0x5DCD69   0x2FE637       63    3.44
+0x5E4991   0x2FE637       59    3.39
+0x69FD34   0x1A4BA0       50    4.95
+0x27A626   0x4BA485       45    5.49
+0x27A5E3   0x09D8E4       44    5.46
+0x2615ED   0x2FE611       39    3.07
+0x5E48E6   0x2FE611       37    3.03
+0x261485   0x00A294       33    2.94
+0x5D36B7   0x00A294       33    2.94
+0x3F4A46   0x423850       32    4.62
+0x3F4D26   0x423850       32    4.62
+0x5D372F   0x2FE618       32    3.00
+0x69EC44   0x1A4C88       32    4.69
+
+# 6894 runs total, 413395 bytes
+# 6876 trivial (flat fill / few distinct values), 410916 bytes
+# 18 non-trivial, 2479 bytes  = 0.0296% of Tales of Phantasia (Japan).gba

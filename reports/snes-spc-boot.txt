@@ -1,0 +1,9 @@
+block 0x33BA66 : type $83, 10982 packed -> 14551 bytes
+
+# idx  length  APU addr   entropy  note
+   0      97  $0180-$01E0   2.75   
+   1   14078  $0840-$3F3D   6.94   
+   2     360  $4000-$4167   5.73   
+  --       -  $0840            -  entry point, end of list
+
+3 chunks, 14535 bytes of APU RAM written, 14551 bytes of the image consumed

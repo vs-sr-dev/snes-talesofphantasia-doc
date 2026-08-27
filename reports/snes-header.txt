@@ -1,0 +1,38 @@
+file   : _work/snes/Tales of Phantasia (Japan).sfc
+size   : 6291456 bytes (48 Mbit)
+
+========================================================================
+header slot: HiROM <- best match  file offset 0x00FFB0
+========================================================================
+  maker code (ext)  : 'AF'
+  game code  (ext)  : 'ATVJ'
+  title             : 'TALES OF PHANTASIA   '
+  map mode   $35    : ExHiROM+FastROM
+  chipset    $02    : ROM + RAM + battery
+  ROM size   $0D    : 8192 KiB nominal (64 Mbit)
+  SRAM size  $03    : 8 KiB
+  region     $00    : Japan (NTSC)
+  dev id     $33    : see extended header
+  version    $00    : 1.0
+  checksum          : $0000   complement $FFFF   consistent
+  vectors (native)  : COP=$F002  BRK=$F002  ABORT=$F002  NMI=$F012  RESET=$F000  IRQ=$F016
+  vectors (emul.)   : COP=$F002  ABORT=$F002  NMI=$F012  RESET=$F01A  IRQ/BRK=$F016
+
+========================================================================
+header slot: ExHiROM   file offset 0x40FFB0
+========================================================================
+  maker code (ext)  : 'AF'
+  game code  (ext)  : 'ATVJ'
+  title             : 'TALES OF PHANTASIA   '
+  map mode   $35    : ExHiROM+FastROM
+  chipset    $02    : ROM + RAM + battery
+  ROM size   $0D    : 8192 KiB nominal (64 Mbit)
+  SRAM size  $03    : 8 KiB
+  region     $00    : Japan (NTSC)
+  dev id     $33    : see extended header
+  version    $00    : 1.0
+  checksum          : $7C57   complement $83A8   consistent
+  vectors (native)  : COP=$F002  BRK=$F002  ABORT=$F002  NMI=$F012  RESET=$F000  IRQ=$F016
+  vectors (emul.)   : COP=$F002  ABORT=$F002  NMI=$F012  RESET=$F01A  IRQ/BRK=$F016
+
+computed checksum over the whole image: $7C57 (complement $83A8)

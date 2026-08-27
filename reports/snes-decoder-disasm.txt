@@ -1,0 +1,202 @@
+# Block decoder $C7:F4CF
+
+C7:F4CF  08           PHP
+C7:F4D0  e2 20        SEP #$20
+C7:F4D2  64 7b        STZ $7B
+C7:F4D4  64 7c        STZ $7C
+C7:F4D6  85 7d        STA $7D
+C7:F4D8  64 6d        STZ $6D
+C7:F4DA  64 6b        STZ $6B
+C7:F4DC  64 7f        STZ $7F
+C7:F4DE  85 80        STA $80
+C7:F4E0  b7 7b        LDA [$7B],Y
+C7:F4E2  c9 81        CMP #$81
+C7:F4E4  f0 0a        BEQ $F4F0
+C7:F4E6  c9 83        CMP #$83
+C7:F4E8  d0 03        BNE $F4ED
+C7:F4EA  4c b1 f5     JMP $F5B1
+C7:F4ED  4c 92 f5     JMP $F592
+C7:F4F0  c8           INY
+C7:F4F1  c2 20        REP #$20
+C7:F4F3  98           TYA
+C7:F4F4  18           CLC
+C7:F4F5  77 7b        ADC [$7B],Y
+C7:F4F7  85 68        STA $68
+C7:F4F9  e2 20        SEP #$20
+C7:F4FB  a9 08        LDA #$08
+C7:F4FD  85 7b        STA $7B
+C7:F4FF  1a           INC A
+C7:F500  85 7e        STA $7E
+C7:F502  64 6a        STZ $6A
+C7:F504  8b           PHB
+C7:F505  68           PLA
+C7:F506  c9 7e        CMP #$7E
+C7:F508  f0 44        BEQ $F54E
+C7:F50A  18           CLC
+C7:F50B  66 6a        ROR $6A
+C7:F50D  d0 08        BNE $F517
+C7:F50F  b7 7b        LDA [$7B],Y
+C7:F511  85 6a        STA $6A
+C7:F513  c8           INY
+C7:F514  38           SEC
+C7:F515  66 6a        ROR $6A
+C7:F517  90 0d        BCC $F526
+C7:F519  b7 7b        LDA [$7B],Y
+C7:F51B  9d 00 00     STA $0000,X
+C7:F51E  c8           INY
+C7:F51F  e8           INX
+C7:F520  c4 68        CPY $68
+C7:F522  90 e7        BCC $F50B
+C7:F524  80 26        BRA $F54C
+C7:F526  5a           PHY
+C7:F527  b7 7e        LDA [$7E],Y
+C7:F529  29 f0        AND #$F0
+C7:F52B  85 6c        STA $6C
+C7:F52D  c2 20        REP #$20
+C7:F52F  8a           TXA
+C7:F530  65 6b        ADC $6B
+C7:F532  38           SEC
+C7:F533  f7 7b        SBC [$7B],Y
+C7:F535  9b           TXY
+C7:F536  aa           TAX
+C7:F537  a5 6c        LDA $6C
+C7:F539  4a           LSR A
+C7:F53A  4a           LSR A
+C7:F53B  4a           LSR A
+C7:F53C  4a           LSR A
+C7:F53D  1a           INC A
+C7:F53E  1a           INC A
+C7:F53F  54 7f 7f     MVN $7F,$7F
+C7:F542  e2 20        SEP #$20
+C7:F544  bb           TYX
+C7:F545  7a           PLY
+C7:F546  c8           INY
+C7:F547  c8           INY
+C7:F548  c4 68        CPY $68
+C7:F54A  90 bf        BCC $F50B
+C7:F54C  28           PLP
+C7:F54D  6b           RTL
+C7:F54E  18           CLC
+C7:F54F  66 6a        ROR $6A
+C7:F551  d0 08        BNE $F55B
+C7:F553  b7 7b        LDA [$7B],Y
+C7:F555  85 6a        STA $6A
+C7:F557  c8           INY
+C7:F558  38           SEC
+C7:F559  66 6a        ROR $6A
+C7:F55B  90 0d        BCC $F56A
+C7:F55D  b7 7b        LDA [$7B],Y
+C7:F55F  9d 00 00     STA $0000,X
+C7:F562  c8           INY
+C7:F563  e8           INX
+C7:F564  c4 68        CPY $68
+C7:F566  90 e7        BCC $F54F
+C7:F568  80 26        BRA $F590
+C7:F56A  5a           PHY
+C7:F56B  b7 7e        LDA [$7E],Y
+C7:F56D  29 f0        AND #$F0
+C7:F56F  85 6c        STA $6C
+C7:F571  c2 20        REP #$20
+C7:F573  8a           TXA
+C7:F574  65 6b        ADC $6B
+C7:F576  38           SEC
+C7:F577  f7 7b        SBC [$7B],Y
+C7:F579  9b           TXY
+C7:F57A  aa           TAX
+C7:F57B  a5 6c        LDA $6C
+C7:F57D  4a           LSR A
+C7:F57E  4a           LSR A
+C7:F57F  4a           LSR A
+C7:F580  4a           LSR A
+C7:F581  1a           INC A
+C7:F582  1a           INC A
+C7:F583  54 7e 7e     MVN $7E,$7E
+C7:F586  e2 20        SEP #$20
+C7:F588  bb           TYX
+C7:F589  7a           PLY
+C7:F58A  c8           INY
+C7:F58B  c8           INY
+C7:F58C  c4 68        CPY $68
+C7:F58E  90 bf        BCC $F54F
+C7:F590  28           PLP
+C7:F591  6b           RTL
+C7:F592  a9 05        LDA #$05
+C7:F594  85 7b        STA $7B
+C7:F596  c2 20        REP #$20
+C7:F598  98           TYA
+C7:F599  18           CLC
+C7:F59A  77 7b        ADC [$7B],Y
+C7:F59C  85 6c        STA $6C
+C7:F59E  e2 20        SEP #$20
+C7:F5A0  a9 09        LDA #$09
+C7:F5A2  85 7b        STA $7B
+C7:F5A4  b7 7b        LDA [$7B],Y
+C7:F5A6  9d 00 00     STA $0000,X
+C7:F5A9  c8           INY
+C7:F5AA  e8           INX
+C7:F5AB  c4 6c        CPY $6C
+C7:F5AD  d0 f5        BNE $F5A4
+C7:F5AF  28           PLP
+C7:F5B0  6b           RTL
+C7:F5B1  c8           INY
+C7:F5B2  c2 20        REP #$20
+C7:F5B4  98           TYA
+C7:F5B5  18           CLC
+C7:F5B6  77 7b        ADC [$7B],Y
+C7:F5B8  85 68        STA $68
+C7:F5BA  e2 20        SEP #$20
+C7:F5BC  a9 08        LDA #$08
+C7:F5BE  85 7b        STA $7B
+C7:F5C0  1a           INC A
+C7:F5C1  85 7e        STA $7E
+C7:F5C3  64 6a        STZ $6A
+C7:F5C5  8b           PHB
+C7:F5C6  68           PLA
+C7:F5C7  c9 7e        CMP #$7E
+C7:F5C9  d0 03        BNE $F5CE
+C7:F5CB  4c 51 f6     JMP $F651
+C7:F5CE  18           CLC
+C7:F5CF  66 6a        ROR $6A
+C7:F5D1  d0 08        BNE $F5DB
+C7:F5D3  b7 7b        LDA [$7B],Y
+C7:F5D5  85 6a        STA $6A
+C7:F5D7  c8           INY
+C7:F5D8  38           SEC
+C7:F5D9  66 6a        ROR $6A
+C7:F5DB  90 0d        BCC $F5EA
+C7:F5DD  b7 7b        LDA [$7B],Y
+C7:F5DF  9d 00 00     STA $0000,X
+C7:F5E2  c8           INY
+C7:F5E3  e8           INX
+C7:F5E4  c4 68        CPY $68
+C7:F5E6  90 e7        BCC $F5CF
+C7:F5E8  80 2a        BRA $F614
+C7:F5EA  b7 7e        LDA [$7E],Y
+C7:F5EC  c9 f0        CMP #$F0
+C7:F5EE  b0 26        BCS $F616
+C7:F5F0  29 f0        AND #$F0
+C7:F5F2  85 6c        STA $6C
+C7:F5F4  5a           PHY
+C7:F5F5  c2 20        REP #$20
+C7:F5F7  8a           TXA
+C7:F5F8  65 6b        ADC $6B
+C7:F5FA  38           SEC
+C7:F5FB  f7 7b        SBC [$7B],Y
+C7:F5FD  9b           TXY
+C7:F5FE  aa           TAX
+C7:F5FF  a5 6c        LDA $6C
+C7:F601  4a           LSR A
+C7:F602  4a           LSR A
+C7:F603  4a           LSR A
+C7:F604  4a           LSR A
+C7:F605  1a           INC A
+C7:F606  1a           INC A
+C7:F607  54 7f 7f     MVN $7F,$7F
+C7:F60A  e2 20        SEP #$20
+C7:F60C  bb           TYX
+C7:F60D  7a           PLY
+C7:F60E  c8           INY
+C7:F60F  c8           INY
+C7:F610  c4 68        CPY $68
+C7:F612  90 bb        BCC $F5CF
+C7:F614  28           PLP

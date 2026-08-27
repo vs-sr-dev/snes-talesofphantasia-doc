@@ -1,0 +1,244 @@
+# Tales of Phantasia (Japan).sfc  (6291456 bytes, block 32768)
+# offset    entropy  %00    %FF    guess
+0x000000    6.71    11.6%   2.3%  packed or dense data
+0x008000    6.61    15.2%   2.5%  packed or dense data
+0x010000    6.61     9.3%   1.6%  packed or dense data
+0x018000    6.64    11.1%   1.2%  packed or dense data
+0x020000    6.62    11.2%   0.9%  packed or dense data
+0x028000    6.89     8.8%   1.4%  packed or dense data
+0x030000    6.01    24.6%   2.3%  code or text-ish
+0x038000    6.59    14.0%   4.0%  packed or dense data
+0x040000    6.53    12.5%   1.0%  packed or dense data
+0x048000    6.63    11.9%   1.0%  packed or dense data
+0x050000    6.92     7.9%   1.1%  packed or dense data
+0x058000    6.67     8.4%   0.8%  packed or dense data
+0x060000    6.45    14.2%   1.6%  data
+0x068000    6.73    10.0%   1.3%  packed or dense data
+0x070000    6.15    14.9%   1.9%  data
+0x078000    6.26    14.9%   2.2%  data
+0x080000    5.71    27.3%   2.3%  code or text-ish
+0x088000    5.42    37.2%   1.4%  code or text-ish
+0x090000    5.90    25.5%   1.6%  code or text-ish
+0x098000    6.32    21.6%   2.8%  code or text-ish
+0x0A0000    6.20    15.7%   1.6%  data
+0x0A8000    6.15    16.2%   0.7%  code or text-ish
+0x0B0000    5.33    36.6%   6.0%  code or text-ish
+0x0B8000    4.92    43.0%   3.2%  code or text-ish
+0x0C0000    4.76    42.0%   6.0%  code or text-ish
+0x0C8000    4.85    37.7%  10.1%  code or text-ish
+0x0D0000    6.25    24.7%   5.0%  data
+0x0D8000    5.70    34.1%   3.6%  code or text-ish
+0x0E0000    5.19    40.1%   2.9%  code or text-ish
+0x0E8000    5.99    28.5%   4.7%  code or text-ish
+0x0F0000    6.27    24.6%   4.9%  data
+0x0F8000    6.55    18.0%   7.4%  packed or dense data
+0x100000    6.17    25.0%   8.4%  data
+0x108000    5.72    30.6%   4.5%  code or text-ish
+0x110000    7.13    11.6%   5.5%  packed or dense data
+0x118000    6.27    23.9%   4.1%  data
+0x120000    5.20    37.7%   3.6%  code or text-ish
+0x128000    5.17    39.7%   3.6%  code or text-ish
+0x130000    6.37    22.5%   5.9%  data
+0x138000    5.36    36.6%   3.6%  code or text-ish
+0x140000    6.57    19.1%   5.4%  packed or dense data
+0x148000    5.64    32.4%   4.1%  code or text-ish
+0x150000    5.71    31.1%   5.4%  code or text-ish
+0x158000    6.39    21.4%   6.3%  data
+0x160000    6.88    14.4%   7.0%  packed or dense data
+0x168000    6.43    21.9%   5.5%  data
+0x170000    6.89    15.2%   6.6%  packed or dense data
+0x178000    6.11    27.8%   4.3%  data
+0x180000    4.90    41.5%   5.6%  code or text-ish
+0x188000    6.23    23.6%   4.5%  code or text-ish
+0x190000    6.09    27.0%   4.6%  code or text-ish
+0x198000    6.16    25.3%   5.1%  code or text-ish
+0x1A0000    5.59    35.3%   2.7%  code or text-ish
+0x1A8000    6.04    26.0%   4.7%  code or text-ish
+0x1B0000    4.81    43.2%   2.6%  code or text-ish
+0x1B8000    5.25    37.5%   4.2%  code or text-ish
+0x1C0000    5.57    32.5%   3.8%  code or text-ish
+0x1C8000    5.48    35.9%   4.4%  code or text-ish
+0x1D0000    5.55    32.8%   2.8%  code or text-ish
+0x1D8000    5.60    34.7%   2.9%  code or text-ish
+0x1E0000    5.20    35.7%   5.6%  code or text-ish
+0x1E8000    5.52    34.2%   4.7%  code or text-ish
+0x1F0000    5.45    36.5%   3.9%  code or text-ish
+0x1F8000    4.91    40.5%   3.6%  code or text-ish
+0x200000    4.39    48.1%   3.9%  code or text-ish
+0x208000    5.39    35.3%   3.5%  code or text-ish
+0x210000    6.95     2.4%   1.8%  packed or dense data
+0x218000    6.88     2.6%   1.9%  packed or dense data
+0x220000    6.89     2.7%   1.9%  packed or dense data
+0x228000    6.96     2.5%   2.0%  packed or dense data
+0x230000    6.88     2.2%   1.7%  packed or dense data
+0x238000    6.97     2.3%   2.0%  packed or dense data
+0x240000    6.82     2.4%   1.9%  packed or dense data
+0x248000    6.87     2.7%   2.0%  packed or dense data
+0x250000    6.90     2.5%   2.0%  packed or dense data
+0x258000    6.99     2.9%   1.8%  packed or dense data
+0x260000    6.81     2.6%   2.0%  packed or dense data
+0x268000    6.91     2.5%   2.0%  packed or dense data
+0x270000    7.02     2.0%   1.7%  packed or dense data
+0x278000    7.09     1.7%   1.6%  packed or dense data
+0x280000    7.33     4.5%   3.1%  packed or dense data
+0x288000    7.34     3.4%   3.2%  packed or dense data
+0x290000    7.32     3.9%   3.3%  packed or dense data
+0x298000    7.31     4.4%   3.6%  packed or dense data
+0x2A0000    7.23     4.7%   4.3%  packed or dense data
+0x2A8000    7.19     5.5%   3.5%  packed or dense data
+0x2B0000    7.15     5.9%   4.2%  packed or dense data
+0x2B8000    7.18     4.6%   4.1%  packed or dense data
+0x2C0000    7.04     5.6%   4.9%  packed or dense data
+0x2C8000    7.16     7.3%   5.3%  packed or dense data
+0x2D0000    6.23     0.0%   0.0%  code or text-ish
+0x2D8000    6.76     2.1%   3.1%  packed or dense data
+0x2E0000    6.79    11.6%   5.1%  packed or dense data
+0x2E8000    6.80    14.1%   5.7%  packed or dense data
+0x2F0000    7.11     9.8%   6.1%  packed or dense data
+0x2F8000    6.51    17.8%   6.9%  packed or dense data
+0x300000    4.94    27.4%   0.0%  code or text-ish
+0x308000    6.53    15.8%   1.6%  packed or dense data
+0x310000    6.78     2.1%   1.7%  packed or dense data
+0x318000    6.90     2.4%   2.1%  packed or dense data
+0x320000    6.97     2.3%   1.7%  packed or dense data
+0x328000    7.01     2.7%   2.0%  packed or dense data
+0x330000    7.00     2.7%   1.9%  packed or dense data
+0x338000    7.39     3.0%   2.7%  packed or dense data
+0x340000    6.95     3.1%   2.3%  packed or dense data
+0x348000    6.87     2.8%   2.6%  packed or dense data
+0x350000    6.93     3.5%   2.1%  packed or dense data
+0x358000    6.92     3.1%   2.2%  packed or dense data
+0x360000    6.94     3.1%   2.2%  packed or dense data
+0x368000    7.08     2.5%   1.9%  packed or dense data
+0x370000    6.75     2.9%   2.3%  packed or dense data
+0x378000    6.97     2.5%   1.9%  packed or dense data
+0x380000    7.15     3.3%   2.1%  packed or dense data
+0x388000    7.13     2.8%   2.1%  packed or dense data
+0x390000    7.23     2.9%   2.1%  packed or dense data
+0x398000    7.30     3.4%   1.7%  packed or dense data
+0x3A0000    7.21     2.9%   2.0%  packed or dense data
+0x3A8000    7.29     3.3%   1.9%  packed or dense data
+0x3B0000    7.40     4.8%   1.7%  packed or dense data
+0x3B8000    7.28     3.4%   1.7%  packed or dense data
+0x3C0000    7.26     3.4%   1.9%  packed or dense data
+0x3C8000    7.35     4.4%   2.1%  packed or dense data
+0x3D0000    7.24     4.6%   1.8%  packed or dense data
+0x3D8000    7.31     4.2%   2.3%  packed or dense data
+0x3E0000    7.38     3.8%   1.9%  packed or dense data
+0x3E8000    7.29     5.4%   2.2%  packed or dense data
+0x3F0000    6.36    23.4%   3.5%  code or text-ish
+0x3F8000    7.12    13.1%   3.4%  packed or dense data
+0x400000    7.25     4.6%   7.1%  packed or dense data
+0x408000    5.26    35.6%   9.0%  code or text-ish
+0x410000    7.27     4.5%   7.0%  packed or dense data
+0x418000    6.00    28.4%   4.3%  code or text-ish
+0x420000    6.95    12.5%   2.8%  packed or dense data
+0x428000    4.07    50.9%   5.9%  code or text-ish
+0x430000    3.37    61.2%   1.5%  data
+0x438000    3.73    56.1%   2.3%  data
+0x440000    3.91    53.7%   3.5%  data
+0x448000    5.55    36.4%   1.7%  code or text-ish
+0x450000    5.33    39.4%   1.7%  code or text-ish
+0x458000    5.69    34.1%   1.6%  code or text-ish
+0x460000    5.34    38.3%   0.5%  code or text-ish
+0x468000    5.87    30.8%   1.4%  code or text-ish
+0x470000    5.22    39.9%   0.5%  code or text-ish
+0x478000    5.99    27.8%   1.2%  code or text-ish
+0x480000    5.82    32.1%   0.5%  code or text-ish
+0x488000    5.50    36.0%   0.8%  code or text-ish
+0x490000    5.51    36.9%   1.8%  code or text-ish
+0x498000    6.77    14.6%   5.2%  packed or dense data
+0x4A0000    6.28    24.4%   6.7%  data
+0x4A8000    5.54    32.5%   2.3%  code or text-ish
+0x4B0000    5.66    31.2%   4.5%  code or text-ish
+0x4B8000    6.62    17.7%   4.3%  packed or dense data
+0x4C0000    7.32     5.1%   7.5%  packed or dense data
+0x4C8000    7.43     5.6%   6.1%  packed or dense data
+0x4D0000    7.25     6.2%   6.8%  packed or dense data
+0x4D8000    7.31     5.3%   7.9%  packed or dense data
+0x4E0000    7.24     6.0%   8.1%  packed or dense data
+0x4E8000    7.32     5.6%   6.9%  packed or dense data
+0x4F0000    7.33     5.6%   6.7%  packed or dense data
+0x4F8000    7.28     6.5%   7.5%  packed or dense data
+0x500000    7.28     6.2%   6.7%  packed or dense data
+0x508000    7.34     6.1%   6.5%  packed or dense data
+0x510000    7.37     5.4%   6.4%  packed or dense data
+0x518000    7.30     6.0%   5.3%  packed or dense data
+0x520000    7.33     6.3%   6.1%  packed or dense data
+0x528000    7.24     6.5%   6.0%  packed or dense data
+0x530000    7.46     5.8%   2.9%  packed or dense data
+0x538000    7.41     6.5%   2.5%  packed or dense data
+0x540000    7.31     7.8%   3.5%  packed or dense data
+0x548000    7.17    10.2%   4.0%  packed or dense data
+0x550000    7.11     9.6%   4.7%  packed or dense data
+0x558000    7.16    10.1%   4.4%  packed or dense data
+0x560000    7.19    10.3%   2.7%  packed or dense data
+0x568000    7.11    11.3%   2.2%  packed or dense data
+0x570000    7.31     4.2%   8.8%  packed or dense data
+0x578000    7.32     6.0%   7.0%  packed or dense data
+0x580000    7.33     3.9%   8.4%  packed or dense data
+0x588000    7.30     5.6%   6.6%  packed or dense data
+0x590000    7.44     6.6%   3.7%  packed or dense data
+0x598000    7.35     7.3%   2.2%  packed or dense data
+0x5A0000    7.14     9.7%   2.1%  packed or dense data
+0x5A8000    7.05    10.8%   1.8%  packed or dense data
+0x5B0000    7.02    11.6%   1.6%  packed or dense data
+0x5B8000    6.94    12.5%   1.6%  packed or dense data
+0x5C0000    7.40     4.9%   6.9%  packed or dense data
+0x5C8000    7.40     5.5%   6.3%  packed or dense data
+0x5D0000    7.28     6.1%   6.5%  packed or dense data
+0x5D8000    7.34     6.3%   5.5%  packed or dense data
+0x5E0000    7.31     7.7%   2.6%  packed or dense data
+0x5E8000    7.18    10.1%   3.4%  packed or dense data
+0x5F0000    6.04    29.0%   4.3%  code or text-ish
+0x5F8000    7.30     6.3%   7.8%  packed or dense data
+
+# merged regions
+0x000000-0x02FFFF   196608 bytes  packed or dense data
+0x030000-0x037FFF    32768 bytes  code or text-ish
+0x038000-0x05FFFF   163840 bytes  packed or dense data
+0x060000-0x067FFF    32768 bytes  data
+0x068000-0x06FFFF    32768 bytes  packed or dense data
+0x070000-0x07FFFF    65536 bytes  data
+0x080000-0x09FFFF   131072 bytes  code or text-ish
+0x0A0000-0x0A7FFF    32768 bytes  data
+0x0A8000-0x0CFFFF   163840 bytes  code or text-ish
+0x0D0000-0x0D7FFF    32768 bytes  data
+0x0D8000-0x0EFFFF    98304 bytes  code or text-ish
+0x0F0000-0x0F7FFF    32768 bytes  data
+0x0F8000-0x0FFFFF    32768 bytes  packed or dense data
+0x100000-0x107FFF    32768 bytes  data
+0x108000-0x10FFFF    32768 bytes  code or text-ish
+0x110000-0x117FFF    32768 bytes  packed or dense data
+0x118000-0x11FFFF    32768 bytes  data
+0x120000-0x12FFFF    65536 bytes  code or text-ish
+0x130000-0x137FFF    32768 bytes  data
+0x138000-0x13FFFF    32768 bytes  code or text-ish
+0x140000-0x147FFF    32768 bytes  packed or dense data
+0x148000-0x157FFF    65536 bytes  code or text-ish
+0x158000-0x15FFFF    32768 bytes  data
+0x160000-0x167FFF    32768 bytes  packed or dense data
+0x168000-0x16FFFF    32768 bytes  data
+0x170000-0x177FFF    32768 bytes  packed or dense data
+0x178000-0x17FFFF    32768 bytes  data
+0x180000-0x20FFFF   589824 bytes  code or text-ish
+0x210000-0x2CFFFF   786432 bytes  packed or dense data
+0x2D0000-0x2D7FFF    32768 bytes  code or text-ish
+0x2D8000-0x2FFFFF   163840 bytes  packed or dense data
+0x300000-0x307FFF    32768 bytes  code or text-ish
+0x308000-0x3EFFFF   950272 bytes  packed or dense data
+0x3F0000-0x3F7FFF    32768 bytes  code or text-ish
+0x3F8000-0x407FFF    65536 bytes  packed or dense data
+0x408000-0x40FFFF    32768 bytes  code or text-ish
+0x410000-0x417FFF    32768 bytes  packed or dense data
+0x418000-0x41FFFF    32768 bytes  code or text-ish
+0x420000-0x427FFF    32768 bytes  packed or dense data
+0x428000-0x42FFFF    32768 bytes  code or text-ish
+0x430000-0x447FFF    98304 bytes  data
+0x448000-0x497FFF   327680 bytes  code or text-ish
+0x498000-0x49FFFF    32768 bytes  packed or dense data
+0x4A0000-0x4A7FFF    32768 bytes  data
+0x4A8000-0x4B7FFF    65536 bytes  code or text-ish
+0x4B8000-0x5EFFFF  1277952 bytes  packed or dense data
+0x5F0000-0x5F7FFF    32768 bytes  code or text-ish
+0x5F8000-0x5FFFFF    32768 bytes  packed or dense data

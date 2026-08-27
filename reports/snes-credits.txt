@@ -1,0 +1,27 @@
+pointer table at $C0:9F88 : 22 entries, NUL terminated at $C0:9FB4
+
+# order  record   width  line 1 / line 2
+   0    $A179    13    Starring                 TAKESHI KUSAO
+   1    $A193    14    Starring                 SATOMI KOHROGI
+   2    $A1AE    11    Co-starring              MIKA KANAI
+   3    $A1C8    14    Co-starring              KAZUHIKO INOUE
+   4    $A1E6    15    Co-starring              KANETO SHIOZAWA
+   5    $A153    17    Character Design         KOHSUKE FUJISHIMA
+   6    $A205    17    Theme Song Lyrics        SHOKO FUJIBAYASHI
+   7    $A22C    22    Theme Song Composition   TOSHIYUKI SEKIGUCHI
+   8    $A25A    14    Singer                   YUKARI YOSHIDA
+   9    $9FB6    15    Game Design              MASAKI NORIMOTO
+  10    $9FD5    17    Total Programming        YOSHIHARU GOTANDA
+  11    $9FFC    22    Expression Programming   SHIGERU UEKI
+  12    $A023    16    Graphic Design           YOSHIAKI INAGAKI
+  13    $A046    14    Graphic Design           MARI KIMURA
+  14    $A064    19    Graphic Design           YASUYUKI SAWADAISHI
+  15    $A08A    14    Graphic Design           TAKESHI YABE
+  16    $A0A9    16    Graphic Design           YUMIKO NISHITANI
+  17    $A0CC    17    Sound Programming        HIROYA HATSUSHIBA
+  18    $A0F3    17    Music Composition        MOTOI SAKURABA
+  19    $A117    17    Music Composition        SHINJI TAMURA
+  20    $A273    17    Music Composition        RYOTA FURUYA
+  21    $A13A    12    Director                 EIJI KIKUCHI
+
+records occupy $C0:9FB6-$C0:A294 (735 bytes)

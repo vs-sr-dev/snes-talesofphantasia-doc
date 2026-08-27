@@ -1,0 +1,8 @@
+# runs of at least 8 consecutive 3-byte long addresses whose targets
+# all decode as blocks
+# table       entries  target banks                 unpacked bytes
+0x028D57        8   $45-$49                    16384
+0x066BEF       12   $49-$4A                    24576
+0x280000      100   $E8-$EC                    411596
+
+# 3 directories

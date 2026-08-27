@@ -1,0 +1,43 @@
+file : _work/gba/Tales of Phantasia (Japan).gba
+size : 8388608 bytes (64 Mbit)
+
+Nintendo logo    : 156 bytes, sha1 17daa0fec02fc33c0f6abb549a8b80b6613b48ee
+header duplicated at 0xC0: yes (multiboot layout)
+
+cartridge header (offset 0x00)
+  title           : 'PHANTASIA'
+  game code       : 'AN8J'
+  maker code      : 'AF'
+  fixed byte      : $96 (correct)
+  unit / device   : $00 / $00
+  software version: $00
+  header checksum : $20 (computed $20) OK
+  entry branch    : 0x000000C0
+
+duplicate header (offset 0xC0)
+  title           : 'PHANTASIA'
+  game code       : 'AN8J'
+  maker code      : 'AF'
+  fixed byte      : $96 (correct)
+  unit / device   : $00 / $00
+  software version: $00
+  header checksum : $20 (computed $20) OK
+  entry branch    : 0x00000180
+
+first words after the header block:
+  0x180  E3A00012
+  0x184  E129F000
+  0x188  E59FD028
+  0x18C  E3A0001F
+  0x190  E129F000
+  0x194  E59FD018
+  0x198  E59F1174
+  0x19C  E28F0018
+  0x1A0  E5810000
+  0x1A4  E59F116C
+  0x1A8  E1A0E00F
+  0x1AC  E12FFF11
+  0x1B0  EAFFFFF2
+  0x1B4  03007E00
+  0x1B8  03007FA0
+  0x1BC  E3A03301

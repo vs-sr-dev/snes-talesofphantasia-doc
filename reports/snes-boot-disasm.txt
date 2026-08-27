@@ -1,0 +1,259 @@
+# Boot page $F000-$FFDB, disassembled from ROM 0x00F000 (mirrored at 0x40F000)
+
+## reset entry ($00:F01A)
+00:F01A  e2 20        SEP #$20
+00:F01C  78           SEI
+00:F01D  d8           CLD
+00:F01E  18           CLC
+00:F01F  fb           XCE
+00:F020  a9 00        LDA #$00
+00:F022  48           PHA
+00:F023  ab           PLB
+00:F024  8d 0c 42     STA $420C  ; HDMAEN
+00:F027  8d 0b 42     STA $420B  ; MDMAEN
+00:F02A  8d 00 42     STA $4200  ; NMITIMEN
+00:F02D  a9 80        LDA #$80
+00:F02F  8d 00 21     STA $2100  ; INIDISP
+00:F032  c2 30        REP #$30
+00:F034  a9 ff 01     LDA #$01FF
+00:F037  1b           TCS
+00:F038  a9 00 21     LDA #$2100
+00:F03B  5b           TCD
+00:F03C  e2 20        SEP #$20
+00:F03E  64 01        STZ $01
+00:F040  64 03        STZ $03
+00:F042  64 05        STZ $05
+00:F044  64 06        STZ $06
+00:F046  64 07        STZ $07
+00:F048  64 08        STZ $08
+00:F04A  64 09        STZ $09
+00:F04C  64 0a        STZ $0A
+00:F04E  64 0b        STZ $0B
+00:F050  64 0c        STZ $0C
+00:F052  64 0d        STZ $0D
+00:F054  64 0d        STZ $0D
+00:F056  64 0e        STZ $0E
+00:F058  64 0e        STZ $0E
+00:F05A  64 0f        STZ $0F
+00:F05C  64 0f        STZ $0F
+00:F05E  64 10        STZ $10
+00:F060  64 10        STZ $10
+00:F062  64 11        STZ $11
+00:F064  64 11        STZ $11
+00:F066  64 12        STZ $12
+00:F068  64 12        STZ $12
+00:F06A  64 13        STZ $13
+00:F06C  64 13        STZ $13
+00:F06E  64 14        STZ $14
+00:F070  64 14        STZ $14
+00:F072  85 15        STA $15
+00:F074  64 16        STZ $16
+00:F076  64 17        STZ $17
+00:F078  64 1a        STZ $1A
+00:F07A  64 1b        STZ $1B
+00:F07C  85 1b        STA $1B
+00:F07E  64 1c        STZ $1C
+00:F080  64 1c        STZ $1C
+00:F082  64 1d        STZ $1D
+00:F084  64 1d        STZ $1D
+00:F086  64 1e        STZ $1E
+00:F088  85 1e        STA $1E
+00:F08A  64 1f        STZ $1F
+00:F08C  64 1f        STZ $1F
+00:F08E  64 20        STZ $20
+00:F090  64 20        STZ $20
+00:F092  64 21        STZ $21
+00:F094  64 22        STZ $22
+00:F096  64 22        STZ $22
+00:F098  64 23        STZ $23
+00:F09A  64 24        STZ $24
+00:F09C  64 25        STZ $25
+00:F09E  64 26        STZ $26
+00:F0A0  64 27        STZ $27
+00:F0A2  64 28        STZ $28
+00:F0A4  64 29        STZ $29
+00:F0A6  64 2a        STZ $2A
+00:F0A8  64 2b        STZ $2B
+00:F0AA  64 2c        STZ $2C
+00:F0AC  64 2d        STZ $2D
+00:F0AE  64 2e        STZ $2E
+00:F0B0  a9 30        LDA #$30
+00:F0B2  85 30        STA $30
+00:F0B4  64 31        STZ $31
+00:F0B6  a9 e0        LDA #$E0
+00:F0B8  85 32        STA $32
+00:F0BA  64 33        STZ $33
+00:F0BC  c2 20        REP #$20
+00:F0BE  a9 00 42     LDA #$4200
+00:F0C1  5b           TCD
+00:F0C2  e2 20        SEP #$20
+00:F0C4  64 00        STZ $00
+00:F0C6  a9 ff        LDA #$FF
+00:F0C8  85 01        STA $01
+00:F0CA  64 02        STZ $02
+00:F0CC  64 03        STZ $03
+00:F0CE  64 04        STZ $04
+00:F0D0  64 05        STZ $05
+00:F0D2  64 06        STZ $06
+00:F0D4  64 07        STZ $07
+00:F0D6  64 08        STZ $08
+00:F0D8  64 0b        STZ $0B
+00:F0DA  64 0c        STZ $0C
+00:F0DC  a9 01        LDA #$01
+00:F0DE  85 0d        STA $0D
+00:F0E0  c2 20        REP #$20
+00:F0E2  a9 06 01     LDA #$0106
+00:F0E5  8d 09 42     STA $4209  ; VTIMEL
+00:F0E8  a9 00 00     LDA #$0000
+00:F0EB  5b           TCD
+00:F0EC  5c 73 bf c0  JML $C0BF73
+00:F0F0  08           PHP
+00:F0F1  e2 20        SEP #$20
+00:F0F3  8b           PHB
+00:F0F4  a2 00 00     LDX #$0000
+00:F0F7  a9 7f        LDA #$7F
+00:F0F9  48           PHA
+00:F0FA  ab           PLB
+00:F0FB  a0 66 ba     LDY #$BA66
+00:F0FE  a9 f3        LDA #$F3
+00:F100  22 cf f4 c7  JSL $C7F4CF
+00:F104  ab           PLB
+00:F105  64 34        STZ $34
+00:F107  a2 00 00     LDX #$0000
+00:F10A  86 00        STX $00
+00:F10C  a9 7f        LDA #$7F
+00:F10E  85 02        STA $02
+00:F110  20 20 f1     JSR $F120
+00:F113  a9 00        LDA #$00
+00:F115  8d 40 21     STA $2140  ; APUIO0
+00:F118  a0 00 00     LDY #$0000
+00:F11B  88           DEY
+00:F11C  d0 fd        BNE $F11B
+00:F11E  28           PLP
+00:F11F  6b           RTL
+
+## APU bring-up helper ($00:F0F0), X/M 16-bit
+00:F0F0  08           PHP
+00:F0F1  e2 20        SEP #$20
+00:F0F3  8b           PHB
+00:F0F4  a2 00 00     LDX #$0000
+00:F0F7  a9 7f        LDA #$7F
+00:F0F9  48           PHA
+00:F0FA  ab           PLB
+00:F0FB  a0 66 ba     LDY #$BA66
+00:F0FE  a9 f3        LDA #$F3
+00:F100  22 cf f4 c7  JSL $C7F4CF
+00:F104  ab           PLB
+00:F105  64 34        STZ $34
+00:F107  a2 00 00     LDX #$0000
+00:F10A  86 00        STX $00
+00:F10C  a9 7f        LDA #$7F
+00:F10E  85 02        STA $02
+00:F110  20 20 f1     JSR $F120
+00:F113  a9 00        LDA #$00
+00:F115  8d 40 21     STA $2140  ; APUIO0
+00:F118  a0 00 00     LDY #$0000
+
+## IPL upload loop ($00:F120)
+00:F120  08           PHP
+00:F121  c2 30        REP #$30
+00:F123  a0 00 00     LDY #$0000
+00:F126  a9 aa bb     LDA #$BBAA
+00:F129  cd 40 21     CMP $2140  ; APUIO0
+00:F12C  d0 fb        BNE $F129
+00:F12E  e2 20        SEP #$20
+00:F130  a9 cc        LDA #$CC
+00:F132  80 26        BRA $F15A
+00:F134  b7 00        LDA [$00],Y
+00:F136  c8           INY
+00:F137  eb           XBA
+00:F138  a9 00        LDA #$00
+00:F13A  80 0b        BRA $F147
+00:F13C  eb           XBA
+00:F13D  b7 00        LDA [$00],Y
+00:F13F  c8           INY
+00:F140  eb           XBA
+00:F141  cd 40 21     CMP $2140  ; APUIO0
+00:F144  d0 fb        BNE $F141
+00:F146  1a           INC A
+00:F147  c2 20        REP #$20
+00:F149  8d 40 21     STA $2140  ; APUIO0
+00:F14C  e2 20        SEP #$20
+00:F14E  ca           DEX
+00:F14F  d0 eb        BNE $F13C
+00:F151  cd 40 21     CMP $2140  ; APUIO0
+00:F154  d0 fb        BNE $F151
+00:F156  69 03        ADC #$03
+00:F158  f0 fc        BEQ $F156
+00:F15A  48           PHA
+00:F15B  c2 20        REP #$20
+00:F15D  b7 00        LDA [$00],Y
+00:F15F  c8           INY
+00:F160  c8           INY
+00:F161  aa           TAX
+00:F162  b7 00        LDA [$00],Y
+00:F164  c8           INY
+00:F165  c8           INY
+00:F166  8d 42 21     STA $2142  ; APUIO2
+00:F169  e2 20        SEP #$20
+00:F16B  e0 01 00     CPX #$0001
+00:F16E  a9 00        LDA #$00
+00:F170  2a           ROL A
+00:F171  8d 41 21     STA $2141  ; APUIO1
+00:F174  69 7f        ADC #$7F
+00:F176  68           PLA
+00:F177  8d 40 21     STA $2140  ; APUIO0
+00:F17A  cd 40 21     CMP $2140  ; APUIO0
+00:F17D  d0 fb        BNE $F17A
+00:F17F  70 b3        BVS $F134
+00:F181  28           PLP
+00:F182  9c 40 21     STZ $2140  ; APUIO0
+00:F185  60           RTS
+00:F186  df 1c ff 1e  CMP $1EFF1C,X
+00:F18A  7b           TDC
+00:F18B  02 df        COP #$DF
+00:F18D  0b           PHD
+00:F18E  ff 13 bb 8a  SBC $8ABB13,X
+00:F192  ff 50 7f 9c  SBC $9C7F50,X
+
+## second-stage boot ($C0:BF73)
+C0:BF73  e2 20        SEP #$20
+C0:BF75  78           SEI
+C0:BF76  a9 00        LDA #$00
+C0:BF78  48           PHA
+C0:BF79  ab           PLB
+C0:BF7A  9c 00 42     STZ $4200  ; NMITIMEN
+C0:BF7D  9c 0b 42     STZ $420B  ; MDMAEN
+C0:BF80  9c 0c 42     STZ $420C  ; HDMAEN
+C0:BF83  22 f0 f0 00  JSL $00F0F0
+C0:BF87  78           SEI
+C0:BF88  64 02        STZ $02
+C0:BF8A  64 04        STZ $04
+C0:BF8C  a9 00        LDA #$00
+C0:BF8E  22 b7 1f c0  JSL $C01FB7
+C0:BF92  58           CLI
+C0:BF93  a9 00        LDA #$00
+C0:BF95  85 36        STA $36
+C0:BF97  a9 0b        LDA #$0B
+C0:BF99  22 54 1f c0  JSL $C01F54
+C0:BF9D  64 04        STZ $04
+C0:BF9F  64 02        STZ $02
+C0:BFA1  a9 01        LDA #$01
+C0:BFA3  22 b7 1f c0  JSL $C01FB7
+C0:BFA7  a9 07        LDA #$07
+C0:BFA9  22 54 1f c0  JSL $C01F54
+C0:BFAD  a9 01        LDA #$01
+C0:BFAF  8d 00 42     STA $4200  ; NMITIMEN
+C0:BFB2  22 52 d9 c9  JSL $C9D952
+C0:BFB6  ea           NOP
+C0:BFB7  ea           NOP
+C0:BFB8  ea           NOP
+C0:BFB9  ea           NOP
+C0:BFBA  ea           NOP
+C0:BFBB  ea           NOP
+C0:BFBC  ea           NOP
+C0:BFBD  ea           NOP
+C0:BFBE  ea           NOP
+C0:BFBF  ea           NOP
+C0:BFC0  ea           NOP
+C0:BFC1  ea           NOP

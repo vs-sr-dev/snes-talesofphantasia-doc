@@ -1,0 +1,103 @@
+# call sites into the block decoder $C7:F4CF
+# callsite            source            block
+0x002026 ($C0:2026)  -                 call site does not use literal operands
+0x007AA2 ($C0:7AA2)  $D6:0000 = 0x160000  type $83  9286 -> 14336 bytes
+0x007AE2 ($C0:7AE2)  $D7:3E25 = 0x173E25  type $83  7834 -> 15360 bytes
+0x007B22 ($C0:7B22)  $DB:A0E0 = 0x1BA0E0  type $83  4961 -> 8192 bytes
+0x007B62 ($C0:7B62)  $E0:A9B5 = 0x20A9B5  type $83  1231 -> 6144 bytes
+0x007BA2 ($C0:7BA2)  $FF:82DD = 0x3F82DD  type $83  561 -> 1536 bytes
+0x007BE2 ($C0:7BE2)  $DE:C23C = 0x1EC23C  type $83  2538 -> 3072 bytes
+0x007C22 ($C0:7C22)  $E0:AE8D = 0x20AE8D  type $83  1210 -> 7168 bytes  [SIZE MISMATCH]
+0x007F84 ($C0:7F84)  $DD:1ED4 = 0x1D1ED4  type $83  3909 -> 8192 bytes
+0x0086F6 ($C0:86F6)  $DD:1ED4 = 0x1D1ED4  type $83  3909 -> 8192 bytes
+0x008BD5 ($C0:8BD5)  $D8:C627 = 0x18C627  type $83  6938 -> 16384 bytes
+0x008C47 ($C0:8C47)  $DF:B003 = 0x1FB003  type $83  2097 -> 10240 bytes
+0x008C7F ($C0:8C7F)  $E0:9571 = 0x209571  type $83  1308 -> 2048 bytes
+0x008CB7 ($C0:8CB7)  $E0:C190 = 0x20C190  type $83  1121 -> 2048 bytes
+0x008CEF ($C0:8CEF)  $DC:0000 = 0x1C0000  type $83  4583 -> 12288 bytes
+0x008D01 ($C0:8D01)  $D8:AAD0 = 0x18AAD0  type $83  6990 -> 8192 bytes
+0x00C440 ($C0:C440)  $DE:C23C = 0x1EC23C  type $83  2538 -> 3072 bytes
+0x00C5D0 ($C0:C5D0)  $DE:C23C = 0x1EC23C  type $83  2538 -> 3072 bytes
+0x00C5E2 ($C0:C5E2)  $E0:8062 = 0x208062  type $83  1350 -> 2001 bytes
+0x00C637 ($C0:C637)  $FF:9FBB = 0x3F9FBB  type $83  109 -> 512 bytes
+0x00F100 ($C0:F100)  $F3:BA66 = 0x33BA66  type $83  10982 -> 14551 bytes
+0x01CE2A ($C1:CE2A)  -                 call site does not use literal operands
+0x01E7F8 ($C1:E7F8)  -                 call site does not use literal operands
+0x03AE40 ($C3:AE40)  $DE:C23C = 0x1EC23C  type $83  2538 -> 3072 bytes
+0x03AE80 ($C3:AE80)  $DE:AD77 = 0x1EAD77  type $83  2652 -> 5120 bytes
+0x03BE7C ($C3:BE7C)  $DE:DFCF = 0x1EDFCF  type $81  2485 -> 8192 bytes  [SIZE MISMATCH]
+0x03BEBC ($C3:BEBC)  $D1:98CD = 0x1198CD  type $83  12602 -> 32768 bytes  [SIZE MISMATCH]
+0x03C0E4 ($C3:C0E4)  $D4:54E9 = 0x1454E9  type $81  10783 -> 14336 bytes  [SIZE MISMATCH]
+0x03C124 ($C3:C124)  $CF:3A60 = 0x0F3A60  type $83  14857 -> 32768 bytes
+0x03C13A ($C3:C13A)  $D9:FFB0 = 0x19FFB0  type $83  67 -> 1024 bytes
+0x03C268 ($C3:C268)  $D6:B00B = 0x16B00B  type $81  8583 -> 14336 bytes  [SIZE MISMATCH]
+0x03C2A8 ($C3:C2A8)  $D0:7143 = 0x107143  type $83  13794 -> 32768 bytes  [SIZE MISMATCH]
+0x03C3FA ($C3:C3FA)  $D5:2620 = 0x152620  type $81  9563 -> 16384 bytes  [SIZE MISMATCH]
+0x03C43A ($C3:C43A)  $CD:D7ED = 0x0DD7ED  type $83  10190 -> 32768 bytes
+0x03C450 ($C3:C450)  $CD:FFE4 = 0x0DFFE4  type $83  19 -> 1024 bytes
+0x03C60B ($C3:C60B)  $D9:B6FD = 0x19B6FD  type $81  6378 -> 16384 bytes  [SIZE MISMATCH]
+0x03C64B ($C3:C64B)  $CF:AE52 = 0x0FAE52  type $83  14740 -> 32768 bytes
+0x03C661 ($C3:C661)  $D0:FFD9 = 0x10FFD9  type $83  13 -> 512 bytes
+0x03C913 ($C3:C913)  $D6:6C7C = 0x166C7C  type $83  8678 -> 14336 bytes  [SIZE MISMATCH]
+0x03C953 ($C3:C953)  $D6:D19B = 0x16D19B  type $83  8142 -> 16384 bytes  [SIZE MISMATCH]
+0x03CA74 ($C3:CA74)  $D7:0000 = 0x170000  type $83  8035 -> 8192 bytes
+0x03CAB4 ($C3:CAB4)  $D1:0000 = 0x110000  type $83  13503 -> 16384 bytes
+0x03CACA ($C3:CACA)  $CE:FFD2 = 0x0EFFD2  type $83  19 -> 512 bytes
+0x03CC82 ($C3:CC82)  $D7:9968 = 0x179968  type $83  7676 -> 16384 bytes
+0x03CCC2 ($C3:CCC2)  $5F:C905 = 0x5FC905  type $83  13926 -> 32768 bytes
+0x03CDEA ($C3:CDEA)  $DA:8FE8 = 0x1A8FE8  type $83  5826 -> 8192 bytes  [SIZE MISMATCH]
+0x03CE2A ($C3:CE2A)  $D0:3980 = 0x103980  type $83  14266 -> 32768 bytes
+0x03CF64 ($C3:CF64)  $DC:7B66 = 0x1C7B66  type $83  4208 -> 8192 bytes
+0x03CFA4 ($C3:CFA4)  $5F:6D00 = 0x5F6D00  type $83  23548 -> 32768 bytes
+0x03D0B2 ($C3:D0B2)  $D9:9D9A = 0x199D9A  type $83  6490 -> 12288 bytes
+0x03D0F2 ($C3:D0F2)  $D1:34C8 = 0x1134C8  type $81  12796 -> 16384 bytes
+0x03D132 ($C3:D132)  $D1:FFDA = 0x11FFDA  type $83  13 -> 512 bytes
+0x03D295 ($C3:D295)  $D6:486F = 0x16486F  type $83  9220 -> 11264 bytes
+0x03D2D5 ($C3:D2D5)  $D8:73C0 = 0x1873C0  type $83  7047 -> 16384 bytes
+0x03D4E8 ($C3:D4E8)  $D7:1F6C = 0x171F6C  type $81  7856 -> 12288 bytes
+0x03D528 ($C3:D528)  $CD:4DC0 = 0x0D4DC0  type $83  17700 -> 32768 bytes
+0x03D53E ($C3:D53E)  $FF:A091 = 0x3FA091  type $83  81 -> 1024 bytes
+0x03D5E1 ($C3:D5E1)  $E0:4D20 = 0x204D20  type $83  1509 -> 3072 bytes  [SIZE MISMATCH]
+0x03D621 ($C3:D621)  $DA:E6B3 = 0x1AE6B3  type $81  5303 -> 16384 bytes  [SIZE MISMATCH]
+0x03D7AB ($C3:D7AB)  $D4:2A80 = 0x142A80  type $81  10848 -> 16384 bytes  [SIZE MISMATCH]
+0x03D7C1 ($C3:D7C1)  $FF:A0EB = 0x3FA0EB  type $83  67 -> 512 bytes
+0x03D80C ($C3:D80C)  $D5:9644 = 0x159644  type $83  9343 -> 32768 bytes  [SIZE MISMATCH]
+0x03D822 ($C3:D822)  $DF:FF3D = 0x1FFF3D  type $83  133 -> 1024 bytes
+0x03D8A7 ($C3:D8A7)  $D7:B76D = 0x17B76D  type $81  7668 -> 16384 bytes
+0x03D8E7 ($C3:D8E7)  $D5:DF4C = 0x15DF4C  type $83  8179 -> 32768 bytes
+0x03DA2E ($C3:DA2E)  $D3:0000 = 0x130000  type $83  12192 -> 16384 bytes  [SIZE MISMATCH]
+0x03DAA2 ($C3:DAA2)  $D2:FF80 = 0x12FF80  type $83  117 -> 1024 bytes
+0x03DC24 ($C3:DC24)  $DD:0F80 = 0x1D0F80  type $81  3915 -> 16384 bytes
+0x03DC64 ($C3:DC64)  $CE:BDE0 = 0x0EBDE0  type $83  15017 -> 32768 bytes  [SIZE MISMATCH]
+0x03DCA4 ($C3:DCA4)  $D5:FF48 = 0x15FF48  type $83  155 -> 1024 bytes
+0x03DDD6 ($C3:DDD6)  $D3:E749 = 0x13E749  type $83  6304 -> 12288 bytes
+0x03DE16 ($C3:DE16)  $DD:5A22 = 0x1D5A22  type $81  3591 -> 16384 bytes  [SIZE MISMATCH]
+0x03E1A0 ($C3:E1A0)  $D1:98CD = 0x1198CD  type $83  12602 -> 32768 bytes  [SIZE MISMATCH]
+0x03E1B7 ($C3:E1B7)  $CF:3A60 = 0x0F3A60  type $83  14857 -> 32768 bytes
+0x03E1CE ($C3:E1CE)  $D0:7143 = 0x107143  type $83  13794 -> 32768 bytes  [SIZE MISMATCH]
+0x03E1E5 ($C3:E1E5)  $CD:D7ED = 0x0DD7ED  type $83  10190 -> 32768 bytes
+0x03E1FC ($C3:E1FC)  $CF:AE52 = 0x0FAE52  type $83  14740 -> 32768 bytes
+0x03E213 ($C3:E213)  $5F:C905 = 0x5FC905  type $83  13926 -> 32768 bytes
+0x03E22A ($C3:E22A)  $D0:3980 = 0x103980  type $83  14266 -> 32768 bytes
+0x03E241 ($C3:E241)  $5F:6D00 = 0x5F6D00  type $83  23548 -> 32768 bytes
+0x03E258 ($C3:E258)  $CD:4DC0 = 0x0D4DC0  type $83  17700 -> 32768 bytes
+0x03E26F ($C3:E26F)  $D5:DF4C = 0x15DF4C  type $83  8179 -> 32768 bytes
+0x03E286 ($C3:E286)  $CE:BDE0 = 0x0EBDE0  type $83  15017 -> 32768 bytes  [SIZE MISMATCH]
+0x03E29D ($C3:E29D)  $D5:9644 = 0x159644  type $83  9343 -> 32768 bytes  [SIZE MISMATCH]
+0x05396F ($C5:396F)  $FF:8B17 = 0x3F8B17  type $81  473 -> 1440 bytes
+0x054A37 ($C5:4A37)  $E0:0780 = 0x200780  type $83  1783 -> 4096 bytes
+0x054D3C ($C5:4D3C)  $E0:64AE = 0x2064AE  type $83  1451 -> 2048 bytes
+0x055449 ($C5:5449)  $DE:3200 = 0x1E3200  type $83  3086 -> 8192 bytes
+0x056484 ($C5:6484)  $FF:9AF9 = 0x3F9AF9  type $83  269 -> 432 bytes
+0x058EBE ($C5:8EBE)  $FF:9EEF = 0x3F9EEF  type $83  195 -> 800 bytes  [SIZE MISMATCH]
+0x05B9F8 ($C5:B9F8)  $FF:51B7 = 0x3F51B7  type $83  767 -> 2048 bytes
+0x05CBC1 ($C5:CBC1)  $DF:0000 = 0x1F0000  type $83  2395 -> 5120 bytes  [SIZE MISMATCH]
+0x05CEE2 ($C5:CEE2)  $DF:0000 = 0x1F0000  type $83  2395 -> 5120 bytes  [SIZE MISMATCH]
+0x066E42 ($C6:6E42)  -                 call site does not use literal operands
+0x067AEC ($C6:7AEC)  -                 call site does not use literal operands
+0x080015 ($C8:0015)  $FF:E000 = 0x3FE000  type $83  6319 -> 10560 bytes
+0x080027 ($C8:0027)  $C9:E000 = 0x09E000  type $83  6182 -> 11238 bytes
+0x08C787 ($C8:C787)  $DF:4019 = 0x1F4019  type $83  2265 -> 5632 bytes  [SIZE MISMATCH]
+0x40F100 ($40:F100)  $F3:BA66 = 0x33BA66  type $83  10982 -> 14551 bytes
+
+# 99 call sites, 94 resolved to a valid block, 76 distinct blocks

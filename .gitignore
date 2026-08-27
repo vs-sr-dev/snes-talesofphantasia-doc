@@ -1,0 +1,16 @@
+# Never commit anything derived from the cartridges themselves.
+*.sfc
+*.smc
+*.gba
+*.zip
+*.spc
+*.brr
+_work/
+extracted/
+out/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
