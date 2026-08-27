@@ -22,7 +22,7 @@ the first.
 |---|---|---|
 | Size / mapping | 6 MiB, **ExHiROM + FastROM** (`$35`) — one of only two commercial ExHiROM games | 8 MiB, flat |
 | Enhancement chip | **none** — plain mask ROM, 5A22 + SPC700 only | n/a |
-| Codec | in-house LZSS, types `$81` / `$83`, 457-byte decoder at `$C7:F4CF` | GBA BIOS `LZ77UnComp` / `RLUnComp` |
+| Codec | in-house LZSS, types `$81` / `$83`, 457-byte decoder at `$C7:F4CF` — [documented on its own](https://github.com/vs-sr-dev/tales-blockcodec-doc) | GBA BIOS `LZ77UnComp` / `RLUnComp` |
 | Asset addressing | literal `bank:offset` immediates at 99 call sites; four small **sparse** directories covering 147 of 1089 blocks | 133 pointer arrays |
 | Audio | hand-written 14 KiB SPC700 driver, ~1.2 MB of raw BRR | Nintendo MusicPlayer2000, 144 songs, ~0.8 MB PCM |
 | Filler (runs of 256 bytes or more) | **2,380 bytes in 6 MiB** — 0.038% | 344,488 bytes in 8 MiB — 4.1%, plus a 49.6 KiB tail |
@@ -53,7 +53,7 @@ Start at [docs/01-overview.md](docs/01-overview.md).
 | [01 — Overview](docs/01-overview.md) | Both cartridges, hashes, region maps |
 | [02 — SNES cartridge](docs/02-snes-cartridge.md) | ExHiROM, the header written twice, the duplicated boot page |
 | [03 — SNES boot](docs/03-snes-boot.md) | Reset, the direct-page trick, the APU command protocol |
-| [04 — The block codec](docs/04-snes-block-codec.md) | Full specification, the `MVN` idiom, verification |
+| [04 — The block codec](docs/04-snes-block-codec.md) | Full specification, the `MVN` idiom, verification — the format on its own is in [tales-blockcodec-doc](https://github.com/vs-sr-dev/tales-blockcodec-doc) |
 | [05 — Resources](docs/05-snes-resources.md) | No file table; the block census; the one real directory |
 | [06 — Audio](docs/06-snes-audio.md) | The SPC700 boot payload decoded; the BRR banks mapped |
 | [07 — Text](docs/07-snes-text.md) | The credit roll, fully decoded — and who it names |

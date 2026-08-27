@@ -8,6 +8,17 @@ are explained below rather than hand-waved.
 Original: `$C7:F4CF`-`$C7:F697`, 457 bytes of 65816. Full listing in
 [`reports/snes-decoder-disasm.txt`](../reports/snes-decoder-disasm.txt).
 
+> This document covers **this cartridge's** implementation: its addresses, its
+> `MVN` idiom, its four near-identical loops and its verification. The format
+> itself is not unique to this game — the 1997 PlayStation *Tales of Destiny*
+> ships the same nine-byte header, the same method numbering in its low bits,
+> the same 4 KiB window and the same run-escape constants — and is documented
+> once, with a decoder that handles both dialects, at
+> [tales-blockcodec-doc](https://github.com/vs-sr-dev/tales-blockcodec-doc).
+> Notably, the 2003 Game Boy Advance rebuild of this same title does **not**
+> use it ([10](10-gba-formats.md)): the codec followed the team, not the
+> series.
+
 ## Calling convention
 
 ```
